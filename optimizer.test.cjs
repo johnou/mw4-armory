@@ -83,3 +83,59 @@ for (const [profile, max] of Object.entries(best)) {
   }
 }
 console.log(count, 'ranked recommendations verified across four profiles');
+
+// The daily snapshot includes the unrestricted winners. Every coded
+// alternative must be achievable by the same model with a smaller pool.
+assert.throws(() => window.recommendClass(armory, 'unknown'));
+for (const mode of ['core','hardcore']) {
+  const hp = mode === 'core' ? 100 : 22;
+  for (const scenario of ['pair','duel']) {
+    const full = window.CLASS_PICKS[mode][scenario];
+    const mapped = window.recommendClass(armory, mode, scenario === 'pair');
+    assert.equal(full.hp, hp);
+    assert.equal(mapped.hp, hp);
+    for (const slot of ['primary','secondary']) {
+      const all = full[slot], coded = mapped[slot];
+      assert.ok(all.count >= coded.count && coded.count > 0);
+      assert.ok(all.picks[0].cost <= coded.picks[0].cost);
+      for (const pool of [all,coded]) {
+        assert.ok(pool.picks.length >= 2);
+        let last = -Infinity;
+        for (const row of pool.picks) {
+          const {weapon,parts,code,values,firstBand,fights} = row;
+          assert.ok(Number.isFinite(row.cost) && row.cost >= last);
+          last = row.cost;
+          assert.equal(armory.guns.get(weapon).slot, slot);
+          assert.ok(armory.valid(weapon,parts));
+          assert.deepEqual(armory.calculate(row),{values,missing:[]});
+          for (const id of armory.stats.keys()) assert.ok(values[id] > 0 && Number.isFinite(values[id]));
+          for (const preset of armory.builds.filter(b=>b.weapon===weapon)) {
+            const keys = Object.keys({...preset.parts,...parts});
+            assert.ok(keys.filter(k=>parts[k]!==preset.parts[k]).length >= 2);
+          }
+          if (pool === coded || code) {
+            assert.ok(code && !armory.builds.some(b=>b.code===code));
+            assert.equal(armory.codeFor(row),code);
+            assert.deepEqual(armory.codec.decode(code),{weapon,parts});
+          }
+          if (mode === 'hardcore') {
+            assert.ok(row.floor >= hp && !parts.laser);
+            assert.ok([parts.muzzle,parts.barrel].some(id=>/silenc|suppress/i.test(armory.parts.get(id)?.about)));
+            assert.ok(fights.every(f=>f.ttk===0 && f.body===1));
+          }
+          assert.equal(fights.length,slot==='primary'?5:3);
+          for (const f of fights) {
+            assert.ok(f.followUp > f.cost && f.miss > f.ttk && f.body >= f.chest);
+            if (weapon !== 'hyeon-burst') assert.equal(f.ttk,(f.chest-1)*60000/values.rpm);
+            if (mode==='core' && f.distance<=firstBand) {
+              if (weapon==='ppsh-41') assert.deepEqual([f.chest,f.body],[5,6]);
+              if (weapon==='hyeon-burst') assert.deepEqual([Math.round(f.ttk),Math.round(f.miss)],[143,322]);
+            }
+          }
+        }
+      }
+    }
+    console.log(mode,scenario,full.primary.count+full.secondary.count,'eligible builds,',
+      mapped.primary.picks[0].code,mapped.secondary.picks[0].code);
+  }
+}

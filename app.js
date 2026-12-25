@@ -72,7 +72,8 @@ function edit(b){
   navigate('builder')
 }
 function render(){
-  const pages={builder:builder,weapons:weaponsPage,builds:buildsPage,saved:savedPage,finder:finderPage,hyperburst:featuredPage}
+  const pages={builder:builder,weapons:weaponsPage,builds:buildsPage,saved:savedPage,finder:finderPage,hyperburst:featuredPage,
+    core:classPicksPage,hardcore:classPicksPage,'core-codes':classPicksPage,'hardcore-codes':classPicksPage}
   const hash=location.hash.slice(1)
   screen=Object.hasOwn(pages,hash)?hash:'builder'
   if(modal.open)modal.close()
@@ -80,7 +81,8 @@ function render(){
   preview=null
   window.scrollTo(0,0)
   $('savedCount').textContent=saved.length
-  for(const a of all('nav a'))a.setAttribute('aria-current',a.hash==='#'+screen?'page':'false')
+  const navScreen=pages[screen]===classPicksPage?'finder':screen
+  for(const a of all('nav a'))a.setAttribute('aria-current',a.hash==='#'+navScreen?'page':'false')
   pages[screen]()
 }
 function builder(){

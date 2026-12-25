@@ -65,8 +65,8 @@ function featuredPage(){
  }))
  const names=new Map([...db.perks,...db.equipment,...db.killstreaks].map(x=>[x.id,x.name]))
  const setup=[['Perks',gear.perks],['Equipment',Object.values(gear.equipment)],['Killstreaks',gear.killstreaks]]
- app.innerHTML=`<div class="pagehead"><div><div class="eyebrow">Multiplayer / Featured class</div>
- <h1>Hyeon Hyperburst + GS Magna</h1></div><a href="#finder">Back to OP Finder</a></div>
+ app.innerHTML=`<div class="pagehead"><div><div class="eyebrow">Multiplayer / Community pairing</div>
+ <h1>Hyeon Hyperburst + GS Magna</h1></div><div class="class-links"><a href="#core">Core class ↗</a><a href="#hardcore">Hardcore class ↗</a></div></div>
  <p>Open with a three-round burst to the upper chest. If you miss a shot, the rifle slows to automatic fire. Fast Hands lets you switch to the full-auto pistol for close fights.</p>
  <div class="cards">${cards(rows,'builds')}</div>
  <div class="section-title"><h2>Class setup</h2></div>
@@ -74,6 +74,111 @@ function featuredPage(){
  <p>${items.map(id=>esc(names.get(id)||id)).join(' · ')}</p></article>`).join('')}</div>
  <p>Import each weapon code separately. Set perks, equipment and streaks manually. Open either build to inspect it with the class plan attached.</p>
  <p class="note">Handpicked pairing · <a href="https://codmunity.gg/weapon/mw4/hyeon-burst">Hyeon Burst</a> and <a href="https://codmunity.gg/weapon/mw4/50-gs">.50 GS</a> presets from CODMunity. Verify in MW4 after patches.</p>`
+}
+let classScenario='pair'
+const codedClasses=new Map()
+function importSteps(target,starter){
+ if(!starter?.code || target.weapon!==starter.weapon || starter.code===target.code)return ''
+ const changes=[]
+ for(const slot of new Set([...Object.keys(starter.parts),...Object.keys(target.parts)])){
+   const from=starter.parts[slot],to=target.parts[slot]
+   if(from===to)continue
+   const name=id=>esc(parts.get(id).name)
+   changes.push(from && to ? `Swap ${name(from)} for ${name(to)}` : from ? 'Remove '+name(from) : 'Add '+name(to))
+ }
+ return `<div class="starter"><small>Import first · Inferred code</small>
+ <div class="actions"><code>${esc(starter.code)}</code>${tool('copy','copy','Copy starter code',starter.code)}</div>
+ <small>Then finish in Gunsmith</small><ul>${changes.map(c=>`<li>${c}</li>`).join('')}</ul></div>`
+}
+function classCard(row,index,hardcore,starter){
+ const w=guns.get(row.weapon),v=row.values,base=arm.base(row.weapon),fight=row.fights[0]
+ const facts=[Math.round(v.ads)+' ms ADS',Math.round(v.stf)+' ms sprint to fire',Math.round(v.mag_size)+' rounds',
+   hardcore?row.floor+' min damage':Math.round(fight.ttk)+' ms close TTK']
+ const recoil=diff(base.horiz_recoil,v.horiz_recoil)
+ const laser=['schlager-visiv-5','sz-gen-6-peq','dcr-78-laser'].includes(row.parts.laser)
+ const warnings=[recoil>1?`Horizontal recoil ${pct(recoil)}`:'',laser?'Visible laser while aiming':''].filter(Boolean)
+ const steps=row.code?'':importSteps(row,starter)
+ const detail=hardcore?
+   `A direct hit deals at least ${row.floor} base damage at every listed range. Cover can reduce damage.`:
+   `${fight.chest} upper chest hits up to about ${row.firstBand.toFixed(1)} m. One miss takes the estimate from ${Math.round(fight.ttk)} to ${Math.round(fight.miss)} ms.`
+ return `<article class="card">
+   <div class="section-title"><span class="eyebrow"><span>${index?'02':'01'}</span> ${index?'Sidearm':'Primary'}</span>
+   ${row.parts.apex?'<span class="apex-label">Apex</span>':''}</div>
+   <h2>${esc(w.name)}</h2>
+   <div class="pills">${facts.map(f=>`<span>${f}</span>`).join('')}</div>
+   <p>${esc(partNames(row).join(' · '))}</p>
+   <p>${detail}</p>
+   ${warnings.length?`<small class="trade">${warnings.join(' · ')}</small>`:''}
+   ${steps}
+   <div class="cardfoot">${row.code?`<code>${esc(row.code)}</code>${tool('copy','copy','Copy code',row.code)}`:`<small>${steps?'Preview the finished build':'Equip manually'}</small>`}
+   ${button('open','Open '+icon('right',14),'end',index)}</div>
+ </article>`
+}
+function classPicksPage(){
+ const [game,filter]=screen.split('-')
+ const hardcore=game==='hardcore',codes=filter==='codes',pair=classScenario==='pair'
+ const title=hardcore?'Hardcore':'Core',other=hardcore?'core':'hardcore'
+ const full=CLASS_PICKS[game][classScenario]
+ const key=game+classScenario
+ if(!codedClasses.has(key))codedClasses.set(key,recommendClass(arm,game,pair))
+ const mapped=codedClasses.get(key)
+ const {primary,secondary,hp}=codes?mapped:full
+ const [gun,runner]=primary.picks,side=secondary.picks[0]
+ if(!gun||!side){
+   app.innerHTML=`<p>No complete class with mapped codes. <a href="#${game}">Show all parts</a></p>`
+   return
+ }
+ const gear={
+   primary:gun.weapon,secondary:side.weapon,melee:'fss-carbon-edge-1095',
+   perks:hardcore?['ghost','ninja','combat-grid']:['quick-fix','fast-hands','battle-hardened'],
+   equipment:hardcore?{tactical:'smoke-grenade',lethal:'throwing-knife','field-upgrade':'trophy-system'}:
+     {tactical:'stim',lethal:'drill-charge','field-upgrade':'trophy-system'},
+   killstreaks:['uav','counter-uav','advanced-uav']
+ }
+ shown=[gun,side].map(b=>({...b,gear}))
+ const names=new Map([...db.perks,...db.equipment,...db.killstreaks].map(x=>[x.id,x.name]))
+ const setup=[['Perks',gear.perks],['Equipment',Object.values(gear.equipment)],['Killstreaks',gear.killstreaks]]
+ const modeLink=(target,label)=>`<a href="#${target}" aria-current="${screen===target?'page':'false'}">${label}</a>`
+ const direction=hardcore?
+   'Run the suppressed pistol in tight rooms and switch to the rifle for longer sightlines. Both clear the one-hit threshold without a laser.':
+   pair?'Push close enough to keep the first damage band. The second opponent matters here, so a short delay between shots helps more than a perfect opening burst.':
+   'Take the first fight on your terms. This ranking rewards the opening kill and ignores how quickly you can start a second fight.'
+ const metric=b=>hardcore?b.floor+' dmg':Math.round(b.fights[0].ttk)+' ms'
+ const compared=[gun,runner,side].filter(Boolean)
+ const count=n=>n.toLocaleString('en-US')
+ const coded=mapped.primary.picks[0],original=full.primary.picks[0]
+ const compare=coded && coded.weapon===original.weapon && coded.code!==original.code?
+   ` Switching to the code version changes primary ADS from ${Math.round(original.values.ads)} to ${Math.round(coded.values.ads)} ms.`:''
+ app.innerHTML=`<div class="pagehead">
+  <div><div class="eyebrow">OP Finder / ${hp} HP / Stats ${esc(db.dates.stats)}</div><h1>${title} class</h1></div>
+  <div class="class-links"><a href="#${other}${codes?'-codes':''}">${hardcore?'Core':'Hardcore'} class ↗</a><a href="#finder">OP Finder</a></div>
+ </div>
+ <div class="filters">
+  <div class="class-switch">${modeLink(game,'All parts')}${modeLink(game+'-codes','Import codes')}</div>
+  <select id="engagement" aria-label="Fight scenario">${opt('pair','Back-to-back fights',pair)}${opt('duel','Single duel',!pair)}</select>
+  <small>${count(primary.count)} primaries · ${count(secondary.count)} sidearms · ${stats.size} stats per build</small>
+ </div>
+ <p>${direction}</p>
+ <div class="cards class-pair">${shown.map((b,i)=>classCard(b,i,hardcore,i?mapped.secondary.picks[0]:coded)).join('')}</div>
+ <p class="note">Check inferred codes in MW4. Import weapons separately and set class gear by hand. ${codes?'':'Choose Import codes to skip manual changes.'}${compare}</p>
+ <div class="cards class-setup">${setup.map(([title,items])=>`<article class="card"><h3>${title}</h3>
+   <p>${items.map(id=>esc(names.get(id)||id)).join(' · ')}</p></article>`).join('')}</div>
+ <section class="class-analysis">
+  <h2>How they compare</h2>
+  <table><thead><tr><th>Weapon</th><th>ADS</th><th>Sprint out</th><th>${hardcore?'Min hit':'5 m TTK'}</th><th>${hardcore?'Velocity':'20 m TTK'}</th></tr></thead>
+  <tbody>${compared.map(b=>`<tr><th scope="row">${esc(guns.get(b.weapon).name)}${b===runner?' · #2':''}</th>
+   <td>${Math.round(b.values.ads)} ms</td><td>${Math.round(b.values.stf)} ms</td><td>${metric(b)}</td>
+   <td>${hardcore?Math.round(b.values.bv)+' m/s':b===side?'n/a':Math.round(b.fights.find(f=>f.distance===20).ttk)+' ms'}</td></tr>`).join('')}</tbody></table>
+  <p class="note">${hardcore?'Minimum direct damage assumes standard ammunition and no penetration.':'TTK counts upper chest hits from the first shot. It excludes aim time, bullet travel and latency. Pistols are scored out to 15 m.'}
+  ${compared.some(b=>b.weapon==='hyeon-burst')?'Hyeon burst timing is a community estimate. Sources disagree on its rate of fire.':''}</p>
+  <details><summary>How the class was chosen</summary>
+   <p>The search uses standard ammo and iron sights on rifles, SMGs, LMGs and pistols with complete stats and a damage profile. Unverified conversions and pellet weapons are excluded. Every result differs from each saved community preset by at least two slots.</p>
+   <p>Each weapon is scored independently. The model tests primaries at 5, 12, 20, 30 and 40 m and sidearms at 5, 9 and 15 m. It weights upper chest hits at 70% and base damage at 30%, with one missed shot in a quarter of fights. ${pair?'The second fight starts at the same distance on the next trigger pull.':''}</p>
+   <p>Handling, movement, recoil, ammo and stability also affect rank. ${hardcore?'Hardcore requires suppression, no laser and at least 22 base damage in every band.':''} Gear is handpicked. Verify attachment compatibility and damage in-game.</p>
+   <p><a href="https://github.com/johnou/mw4-armory#original-multiplayer-classes">Method and sources</a> · <a href="https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes">Season 1 damage tables</a></p>
+  </details>
+ </section>`
+ $('engagement').onchange=e=>{classScenario=e.target.value;classPicksPage();$('engagement').focus()}
 }
 function finderPage(){
  const source=arm.weapons.filter(w=>builds.some(b=>b.weapon===w.id))
@@ -93,7 +198,7 @@ function finderPage(){
    rows=allGuns?source.flatMap(w=>optimizeBuilds(arm,w.id,finderProfile).slice(0,1)).sort((a,b)=>b.score-a.score):optimizeBuilds(arm,finderWeapon,finderProfile)
    note=`Weighted gains over ${allGuns?'each weapon’s own base stats':'the stock '+esc(guns.get(finderWeapon).name)} for ${profile.name.toLowerCase()} play. ${allGuns?'The largest improvement may come from a weaker base weapon. ':''}Only combinations with mapped codes and reported modifiers qualify. Check inferred codes in MW4.`
  }
- app.innerHTML=`<div class="pagehead"><div><div class="eyebrow">Build optimizer / Stats feed ${db.dates.stats}</div><h1>OP Finder</h1></div><div class="actions"><a href="#hyperburst">Featured class ↗</a>${button('weights',icon('info')+'How scores work')}</div></div>
+ app.innerHTML=`<div class="pagehead"><div><div class="eyebrow">Build optimizer / Stats feed ${db.dates.stats}</div><h1>OP Finder</h1></div><div class="class-links"><a href="#core">Core class ↗</a><a href="#hardcore">Hardcore class ↗</a>${button('weights',icon('info')+'How scores work')}</div></div>
  <div class="filters finderbar"><select id="findWeapon" aria-label="Optimize weapon">
  ${opt('all','Best gain per weapon',allGuns)}${opt('multiplayer','S-tier · Multiplayer presets',scope==='multiplayer')}${opt('dmz','S-tier · DMZ presets',scope==='dmz')}
  ${gunOptions(scope==='single'?finderWeapon:'',source)}</select>

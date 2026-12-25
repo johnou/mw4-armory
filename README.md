@@ -4,7 +4,7 @@ Plan a class, rotate a 3D weapon preview and compare attachment effects against 
 
 Armory is an independent fan project with no affiliation with Activision or its studios. It runs in your browser without a login.
 
-[Open Armory](https://just.johno.it/mw4-armory/) · [Featured multiplayer class](https://just.johno.it/mw4-armory/#hyperburst) · [Refresh runs](https://github.com/johnou/mw4-armory/actions/workflows/armory.yml)
+[Open Armory](https://just.johno.it/mw4-armory/) · [Core class](https://just.johno.it/mw4-armory/#core) · [Hardcore class](https://just.johno.it/mw4-armory/#hardcore) · [Refresh runs](https://github.com/johnou/mw4-armory/actions/workflows/armory.yml)
 
 ## Run locally
 
@@ -17,6 +17,18 @@ Open index.html for the offline site. For consistent browser storage use Node 20
 - Click Plan class for perks, weapons, equipment and killstreaks, then Save build. Only the active weapon attachments are in an MW4 code.
 - OP Finder compares mapped combinations against the selected stock weapon. Profile weights apply to signed percentage changes, reversing the sign for lower-is-better metrics. The top recommendation maximizes this score across eligible combinations. Alternatives favor different parts. This does not predict actual damage, TTK, match results or player skill.
 - Use the matching weapon in MW4, select Builds → Import Weapon Build Code, then verify the preview. Neither inferred nor third-party codes have been tested in-game here. The app does not interact with your account.
+
+## Original multiplayer classes
+
+OP Finder offers two searches for each mode. **All parts** includes attachments whose share codes are unknown. When possible, import a starter code and make the listed changes in Gunsmith. **Import codes** restricts the search to combinations that encode and decode to the same parts. Both searches exclude presets and one-slot changes to the current community catalog. The daily build reruns the wider search during `node bundle.cjs`. Smaller code searches run in the browser.
+
+The model ranks primary weapons and sidearms separately for aggressive multiplayer. Counts represent individual weapon setups. Perks, equipment and streaks are handpicked. There are 20 Season 1 damage profiles across assault rifles, SMGs, LMGs and pistols. Candidates need 30 complete stats, standard ammo and iron sights. The search excludes canted lasers, dual wielding and unmodeled conversions. The VEL 46 Snap keeps the normal damage bands. Hardcore also requires a suppressor, no laser and at least 22 base damage in every band.
+
+- Core assumes 100 HP. Hardcore assumes 22 HP. Damage thresholds use direct hits without cover. Range multipliers scale each stock distance. TTK starts with the first shot. Continuous fire takes one fewer shot interval than the number of hits. The Hyeon uses an estimated 840 RPM within bursts and a 179 ms gap. Burst and trigger rates vary between sources.
+- Primary distances of 5, 12, 20, 30 and 40 m carry weights of 35%, 30%, 20%, 10% and 5%. Pistols use 5, 9 and 15 m at 50%, 30% and 20%. The model assumes upper chest hits in 70% of fights, base damage in 30%, and one miss in 25%. Back-to-back fights add a second target at the same distance on the next trigger pull, including any remaining burst rounds. Single duel stops after one target.
+- The ranking includes bullet travel time and starts from ADS transitions 55% of the time, sprinting 25% and pre-aim 20%. The remaining 25 stats use bounded differences from the median stock weapon for each slot. See [optimizer.js](optimizer.js) for weights. These are preferences. The model cannot predict player accuracy, recoil control, network conditions or patch changes.
+
+Damage profiles are maintained separately from automated stat updates. Sources include [Infinity Ward's Season 1 notes](https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes), [PPSh-41 tuning](https://codloadout.gitlab.io/mw4/weapons/ppsh-41/), [GGRanked's Patriot](https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/patriot-xmr/stats) and [SANG profiles](https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/sang-9mm/stats), [Hardcore damage comparison](https://mw4.mgn.gg/hardcore-health) and [burst timing estimates](https://codmunity.gg/weapon-stats/mw4).
 
 ## Data
 
