@@ -26,7 +26,7 @@ function cards(rows,kind){
    <div class="section-title"><h2>${esc(b.name||w.name)}</h2>${kind==='finder'?`<span class="score">${pct(b.score)}</span>`:''}</div>
    <p>${esc(partNames(b).join(' · ')||'Stock weapon')}</p>
    <div class="pills">${focus.map(([k,n])=>`<span>${statName(k)} ${delta(k,n)}</span>`).join('')}</div>
-   <small>${b.gear?'Class saved · ':''}${missing.length?'Partial stats · ':''}${arm.match(b)?'Community preset':code?'Inferred code':'Planner only'}</small>
+   <small>${b.gear?(kind==='saved'?'Class saved · ':'Class plan · '):''}${missing.length?'Partial stats · ':''}${arm.match(b)?'Community preset':code?'Inferred code':'Planner only'}</small>
    <div class="cardfoot">${code?`<code>${esc(code)}</code>${tool('copy','copy','Copy code',code)}`:''}${button('open','Open '+icon('right',14),'end',i)}</div>
    </article>`
  }).join('')||'<p>No matching builds.</p>'
