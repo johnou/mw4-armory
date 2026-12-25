@@ -35,7 +35,8 @@ function persist(key,value){
 const usable = b=>b&&arm.valid(b.weapon,b.parts)
 const draftOf = b=>({weapon:b.weapon,parts:{...b.parts},gear:b.gear,code:b.code,id:b.id})
 let draft=read('draft',null)
-if(!usable(draft)) draft=draftOf(builds.find(b=>b.code==='C04-3YJ11-ZY11'))
+if(!usable(draft)) draft=draftOf(builds.find(b=>b.code==='C04-3YJ11-ZY11')||
+  builds.find(b=>b.weapon==='warlord'&&b.apex)||builds[0])
 let saved=read('saved',[]).filter(usable)
 let preview, timer, screen, benchmark, finderWeapon, finderProfile='balanced'
 const app=$('app'),modal=$('modal')
@@ -71,7 +72,7 @@ function edit(b){
   navigate('builder')
 }
 function render(){
-  const pages={builder:builder,weapons:weaponsPage,builds:buildsPage,saved:savedPage,finder:finderPage}
+  const pages={builder:builder,weapons:weaponsPage,builds:buildsPage,saved:savedPage,finder:finderPage,hyperburst:featuredPage}
   const hash=location.hash.slice(1)
   screen=Object.hasOwn(pages,hash)?hash:'builder'
   if(modal.open)modal.close()

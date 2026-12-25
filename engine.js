@@ -1,5 +1,8 @@
 // Shared by the browser and the offline regression checks.
 window.createArmory = function (db, extras = [], extraBuilds = []) {
+  // When the feed gains a seasonal weapon, its live record takes precedence.
+  extras = extras.filter(w=>!db.weapons.some(row=>row.id===w.id))
+  extraBuilds = extraBuilds.filter(b=>!db.builds.some(row=>row.code===b.code && row.mode===b.mode))
   const weapons = [...db.weapons, ...extras]
   const byId = list => new Map(list.map(row => [row.id, row]))
   const normalize = name => name.toLowerCase().replace(/[^a-z0-9]/g, '')

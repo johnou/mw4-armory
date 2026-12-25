@@ -5,8 +5,9 @@ function showInfo(){
  <p>${info.counts['.ff']} fastfiles · ${info.counts['.xpak']} XPAK files · ${info.counts['.xsub']} XSUB files. No loose model files or weapon tables found. The ${info.scanned} checked UI and shared packages contained no readable matches for the tested terms. Class previews are original illustrations.</p>
  <details><summary>${info.packageIds.length} multiplayer package labels</summary><p>${info.packageIds.join(' · ')}</p></details>
  <hr>`:'<p>Weapon previews are original illustrations. Saved builds stay in this browser.</p>'
- popup(info?'Data & local installation':'Data & sources',`${local}<h3>Data sources</h3><p><a href="https://codloadout.gitlab.io/ai/">COD Loadout</a> · Launch sheets ${db.dates.launch}, attachment catalog ${db.dates.attachments}, builds and stat modifiers ${db.dates.stats}. Community estimates from <a href="https://codmunity.gg/weapon-stats/mw4">CODMunity</a>. Multipliers are combined by multiplication. Missing values are excluded.</p>
- ${Object.entries(db.sources).map(([k,arr])=>`<p>${k.toUpperCase()} · ${arr.map(x=>`<a href="${x.url}">${x.name}</a>`).join(' / ')}</p>`).join('')}
+ popup(info?'Data & local installation':'Data & sources',`${local}<h3>Data sources</h3><p><a href="https://codloadout.gitlab.io/ai/">COD Loadout</a> · Checked daily on GitHub Pages. Dates below refer to source snapshots. Community estimates from <a href="https://codmunity.gg/weapon-stats/mw4">CODMunity</a>. Multipliers are combined by multiplication. Missing values are excluded.</p>
+ ${Object.entries(db.sources).map(([k,arr])=>`<p>${esc(k.toUpperCase())} · ${esc(db.dates[k])} · ${arr.map(x=>`<a href="${esc(x.url)}">${esc(x.name)}</a>`).join(' / ')}</p>`).join('')}
+ <h3>Seasonal supplements</h3><p>Manually maintained when absent from the feeds.</p>
  <p>${MW4_CATALOG.map(g=>`<a href="${g.source}">${esc(g.name)}</a> ${g.codeSource?`<a href="${g.statsSource||g.codeSource}">stats</a>`:''}`).join(' · ')}</p>
  <p>Community codes and inferred combinations can change with patches. Confirm in-game. No Activision affiliation or account access.</p>`)
 }
@@ -31,7 +32,7 @@ function cards(rows,kind){
  }).join('')||'<p>No matching builds.</p>'
 }
 function buildsPage(){
- app.innerHTML=`<div class="pagehead"><div><div class="eyebrow">${builds.length} presets / CODMunity</div><h1>Community builds</h1></div></div>
+ app.innerHTML=`<div class="pagehead"><div><div class="eyebrow">${builds.length} presets / CODMunity · Feed ${db.dates.builds}</div><h1>Community builds</h1></div></div>
  <div class="filters">${searchBox('Weapon, attachment or code')}<select id="mode" aria-label="Game mode"><option value="">All modes</option><option value="multiplayer">Multiplayer</option><option value="dmz">DMZ</option></select></div><div class="cards" id="results"></div>`
  function update(){
   const q=$('search').value.toLowerCase(),m=$('mode').value
@@ -52,6 +53,28 @@ function savedPage(){
    }catch{notify('Choose a valid Armory backup.')}
  }
 }
+function featuredPage(){
+ const gear={
+   primary:'hyeon-burst',secondary:'50-gs',melee:'fss-carbon-edge-1095',
+   perks:['quick-fix','fast-hands','battle-hardened'],
+   equipment:{tactical:'stim',lethal:'drill-charge','field-upgrade':'trophy-system'},
+   killstreaks:['uav','counter-uav','advanced-uav']
+ }
+ const rows=['A09-43QCD-D4HTW-VI11','P02-32TKA-XXLQU-4D11'].map(code=>({
+   ...builds.find(b=>b.code===code),gear
+ }))
+ const names=new Map([...db.perks,...db.equipment,...db.killstreaks].map(x=>[x.id,x.name]))
+ const setup=[['Perks',gear.perks],['Equipment',Object.values(gear.equipment)],['Killstreaks',gear.killstreaks]]
+ app.innerHTML=`<div class="pagehead"><div><div class="eyebrow">Multiplayer / Featured class</div>
+ <h1>Hyeon Hyperburst + GS Magna</h1></div><a href="#finder">Back to OP Finder</a></div>
+ <p>Open with a three-round burst to the upper chest. If you miss a shot, the rifle slows to automatic fire. Fast Hands lets you switch to the full-auto pistol for close fights.</p>
+ <div class="cards">${cards(rows,'builds')}</div>
+ <div class="section-title"><h2>Class setup</h2></div>
+ <div class="cards">${setup.map(([title,items])=>`<article class="card"><h3>${title}</h3>
+ <p>${items.map(id=>esc(names.get(id)||id)).join(' · ')}</p></article>`).join('')}</div>
+ <p>Import each weapon code separately. Set perks, equipment and streaks manually. Open either build to inspect it with the class plan attached.</p>
+ <p class="note">Handpicked pairing · <a href="https://codmunity.gg/weapon/mw4/hyeon-burst">Hyeon Burst</a> and <a href="https://codmunity.gg/weapon/mw4/50-gs">.50 GS</a> presets from CODMunity. Verify in MW4 after patches.</p>`
+}
 function finderPage(){
  const source=arm.weapons.filter(w=>builds.some(b=>b.weapon===w.id))
  if(!finderWeapon)finderWeapon=draft.weapon
@@ -65,12 +88,12 @@ function finderPage(){
    const tierSource=multiplayer?'ggranked':'dmzradar'
    rows=db.tiers.filter(t=>t.source===tierSource&&t.tier==='S').map(t=>
      builds.find(b=>b.weapon===t.weapon&&b.mode===scope&&(!multiplayer||!!b.parts.apex===t.apex))).filter(Boolean)
-   note=`Published presets for weapons on ${multiplayer?'ggranked’s November 2026 Multiplayer':'DMZ Radar’s October 2026 DMZ'} S list. The rankings apply to the weapons. Only matching codes are shown.`
+   note=`Published presets for weapons on ${multiplayer?'ggranked’s Multiplayer':'DMZ Radar’s DMZ'} S list. Rankings apply to the weapons. Tier snapshot ${db.dates.tiers}.`
  }else{
    rows=allGuns?source.flatMap(w=>optimizeBuilds(arm,w.id,finderProfile).slice(0,1)).sort((a,b)=>b.score-a.score):optimizeBuilds(arm,finderWeapon,finderProfile)
    note=`Weighted gains over ${allGuns?'each weapon’s own base stats':'the stock '+esc(guns.get(finderWeapon).name)} for ${profile.name.toLowerCase()} play. ${allGuns?'The largest improvement may come from a weaker base weapon. ':''}Only combinations with mapped codes and reported modifiers qualify. Check inferred codes in MW4.`
  }
- app.innerHTML=`<div class="pagehead"><div><div class="eyebrow">Build optimizer / MW4</div><h1>OP Finder</h1></div>${button('weights',icon('info')+'How scores work')}</div>
+ app.innerHTML=`<div class="pagehead"><div><div class="eyebrow">Build optimizer / Stats feed ${db.dates.stats}</div><h1>OP Finder</h1></div><div class="actions"><a href="#hyperburst">Featured class ↗</a>${button('weights',icon('info')+'How scores work')}</div></div>
  <div class="filters finderbar"><select id="findWeapon" aria-label="Optimize weapon">
  ${opt('all','Best gain per weapon',allGuns)}${opt('multiplayer','S-tier · Multiplayer presets',scope==='multiplayer')}${opt('dmz','S-tier · DMZ presets',scope==='dmz')}
  ${gunOptions(scope==='single'?finderWeapon:'',source)}</select>

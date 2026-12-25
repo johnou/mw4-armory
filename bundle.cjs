@@ -10,8 +10,8 @@ const stats = read('stats')
 const urls = arr => arr.map(({name,publisher,url})=>({name:name||publisher,url}))
 const db = {
   classes, weapons, attachmentTypes, attachments, perks, equipment, killstreaks, builds, stats, tiers, pickRates,
-  sources:{tiers:urls(tierMeta.sources),launch:urls(meta.sources),attachments:urls(attachmentMeta.sources),builds:urls(buildMeta.sources)},
-  dates:{launch:meta.updated,attachments:attachmentMeta.updated,stats:stats.meta.updated,builds:buildMeta.updated}
+  sources:{tiers:urls(tierMeta.sources),launch:urls(meta.sources),attachments:urls(attachmentMeta.sources),builds:urls(buildMeta.sources),stats:urls(stats.meta.sources)},
+  dates:{launch:meta.updated,attachments:attachmentMeta.updated,stats:stats.meta.updated,builds:buildMeta.updated,tiers:tierMeta.updated}
 }
 const skip=new Set(['summary','picture','cons','pros','notice','meta','sourcesList'])
 fs.writeFileSync(path.join(__dirname,'database.js'),

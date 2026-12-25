@@ -4,6 +4,8 @@ Plan a class, rotate a 3D weapon preview and compare attachment effects against 
 
 Armory is an independent fan project with no affiliation with Activision or its studios. It runs in your browser without a login.
 
+[Open Armory](https://just.johno.it/mw4-armory/) · [Featured multiplayer class](https://just.johno.it/mw4-armory/#hyperburst) · [Refresh runs](https://github.com/johnou/mw4-armory/actions/workflows/armory.yml)
+
 ## Run locally
 
 Open index.html for the offline site. For consistent browser storage use Node 20.19 or later and run `node serve.cjs` from this folder, then browse to http://127.0.0.1:4174/. The server only serves the app assets on loopback. A different browser, host, port or file URL gets separate saves. Use Saved → Export JSON to back up your builds and class plans.
@@ -22,7 +24,7 @@ Five public [COD Loadout files](https://codloadout.gitlab.io/ai/) are stored und
 
 The app uses community bases and multiplies available modifiers. The damage range index starts at 100 for each gun. Blank and missing data stay unknown. Stock specifications may differ from community measurements or current patches. Some community presets have partial slot lists. The app preserves original codes and skips inconsistent slot mappings during inference. OP Finder excludes incomplete effects. Game codes serialize attachment IDs. Tests check local encoding consistency only.
 
-| COD Loadout snapshot | Data date | Original sources |
+| COD Loadout snapshot | Initial data date | Original sources |
 |---|---|---|
 | [Launch data](https://codloadout.gitlab.io/data/mw4.json) | 2026-10-24 | Activision |
 | [Attachments](https://codloadout.gitlab.io/data/mw4-community-attachments.json) | 2026-10-28 | DMZ Codex, DMZ Radar, wzranked, ggranked, CODMunity |
@@ -33,6 +35,12 @@ The app uses community bases and multiplies available modifiers. The damage rang
 The browser draws original interactive class illustrations from model.js. They vary by weapon and selected parts. They are approximations. The optional local install scan supplies patch and package metadata only. Git ignores the generated installation.js file.
 
 ## Maintenance
+
+GitHub Actions checks the [COD Loadout index](https://codloadout.gitlab.io/ai/) daily at 04:17 UTC. To check now, use **Actions → Refresh and publish Armory → Run workflow** on main. The job downloads only files with newer dates, validates the combined dataset, runs the test suite, and commits changed snapshots and database.js to main. It publishes only the browser assets to Pages. A failed check leaves the previous deployment live. A push to main rebuilds directly from the checked-in snapshots. Set the Pages source to GitHub Actions.
+
+The site’s information panel shows current snapshot dates. Updates depend on when the source republishes each feed. Seasonal additions, Warlord levels and reference builds in catalog.js and levels.js are curated separately. Live records take priority. Changes pushed by the bot can be brought into a clean local checkout with `git pull --ff-only`.
+
+- `node refresh.cjs` checks for new data and writes changed JSON to data/. Run `node refresh.test.cjs`, `node bundle.cjs` and `node test.cjs` before using or publishing the results.
 
 - `node test.cjs` checks the catalog, share-code mapping and optimizer.
 - `node bundle.cjs` regenerates database.js from the five JSON files. If replacing them with newer snapshots from COD Loadout, keep the same names, check provenance and run the tests.

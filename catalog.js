@@ -244,6 +244,20 @@
 
   // The launch bundle omitted these pistol builds.
   window.MW4_EXTRA_BUILDS = [
+    // Keep references for the featured class and the original Lumen comparisons
+    // when the live list rotates. Live records with the same code win.
+    preset('hyeon-burst','multiplayer','Versatile',true,'A09-43QCD-D4HTW-VI11',11,{
+      muzzle:'FSS IS40',barrel:'Mugi Hwando-Z3 521mm',underbarrel:'FSS TAC90 Grip',
+      'rear-grip':'HYN-Meipeul',ammunition:'6.8x43mm Overpressured'
+    }),
+    preset('warlord','multiplayer','Close Range',true,'C04-3YJ11-ZY11',11,{
+      muzzle:'Mugi Kalnal-T 12G',barrel:'NK Gangta-12G','rear-grip':'DV3-Sinsok Grip',
+      stock:'Mugi Tac-717 Stock',bolt:'L-Strike Bolt'
+    }),
+    preset('warlord','dmz','Close Range',true,'C04-3SKJY-9J71',11,{
+      muzzle:'Mugi Kalnal-H 12G',barrel:'NK Gangta-12G',underbarrel:'MIRE-50 Tac Grip',
+      stock:'Mugi Tac-717 Stock',bolt:'L-Strike Bolt'
+    }),
     preset('50-gs', 'multiplayer', 'Close Range', true, 'P02-32TKA-XXLQU-4D11', 11, {
       muzzle: 'FTAC HVY-S50', laser: 'XT-100', 'rear-grip': 'TT Iron Guard Kit',
       ammunition: '.50 Pistol Overpressured', magazine: '25 Round Drum Mag'
