@@ -1,0 +1,10 @@
+# Per-machine installation scan and exported builds
+/installation.js
+/armory-builds*.json
+.env
+.env.*
+node_modules/
+.idea/
+.vscode/
+*.log
+dist/

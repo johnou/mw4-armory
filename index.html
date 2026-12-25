@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1015">
+  <title>Armory | MW4 loadout builder</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 32'%3E%3Cpath fill='%235ee4c2' d='M0 30 16 2h6L6 30zm11 0 13-22 12 22h-7l-5-10-6 10z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="database.js"></script>
+  <script defer src="levels.js"></script>
+  <script defer src="catalog.js"></script>
+  <script defer src="codec.js"></script>
+  <script defer src="engine.js"></script>
+  <script>
+    if (location.protocol === 'file:' || ['localhost', '127.0.0.1'].includes(location.hostname)) {
+      const local = document.createElement('script')
+      local.src = 'installation.js'
+      document.head.append(local)
+    }
+  </script>
+  <script defer src="optimizer.js"></script>
+  <script defer src="model.js"></script>
+  <script defer src="icons.js"></script>
+  <link rel="stylesheet" href="class.css">
+  <script defer src="class.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="pages.js"></script>
+</head>
+<body>
+<header><div class="shell top">
+  <a class="brand" href="#builder" aria-label="Armory home"><svg width="35" height="32" viewBox="0 0 36 32" fill="currentColor"><path d="M0 30 16 2h6L6 30zm11 0 13-22 12 22h-7l-5-10-6 10z"/></svg>ARMORY <span>MW4</span></a>
+  <nav aria-label="Main"><a href="#builder">Builder</a><a href="#weapons">Weapons</a><a href="#builds">Builds</a><a href="#finder">OP Finder</a><a href="#saved">Saved <span id="savedCount">0</span></a></nav>
+  <div class="tools"><button id="info" class="icon" aria-label="Sources and coverage" title="Sources and coverage"></button><button id="import">Import code</button></div>
+</div></header>
+<main class="shell" id="app"><p>Loading the armory…</p></main>
+<footer class="shell"><span>Independent MW4 fan tool · Local saves only</span><button id="credits" class="text">Data from COD Loadout &amp; CODMunity ↗</button></footer>
+<dialog id="modal" aria-labelledby="modalHeading"></dialog>
+<div id="toast" role="status"></div>
+</body>
+</html>

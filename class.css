@@ -1,0 +1,20 @@
+#class-plan{display:grid;gap:14px}
+#class-plan .gear-intro{margin:0;color:#b1bfcb;font-size:13px}
+#class-plan fieldset{margin:0;padding:0;min-width:0;border:0;border-top:1px solid #34424c}
+#class-plan legend{padding:0 12px 0 0;color:#e3ecf2;font-size:14px;font-weight:650;line-height:1.35}
+#class-plan .gear-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:8px}
+#class-plan label{display:grid;min-width:0;gap:4px;margin:0}
+#class-plan label span{color:#a7bac8;font-size:12px;line-height:1.3}
+#class-plan select{width:100%;margin:0;min-width:0;font-size:14px;padding-block:8px;text-overflow:ellipsis}
+#class-plan select:disabled{opacity:.82;color:#74e7c9}
+#class-plan .gear-detail{padding:10px 12px;font-size:13px;line-height:1.46;color:#b4c3ce;background:#10171e;border-radius:6px;min-height:60px}
+#class-plan .gear-detail strong{color:#70e1c4;margin-right:6px}
+#class-plan .gear-end{display:flex;align-items:center;gap:8px}
+#class-plan .gear-end small{line-height:1.45;margin-right:auto;max-width:41ch;color:#a7bac8;font-size:12px}
+#class-plan .gear-end button{white-space:nowrap}
+@media(max-width:620px){
+  #class-plan .gear-row{grid-template-columns:1fr}
+  #class-plan label{grid-template-columns:minmax(90px,31%) minmax(0,1fr);align-items:center}
+  #class-plan .gear-end{flex-wrap:wrap;justify-content:flex-end}
+  #class-plan .gear-end small{min-width:100%}
+}

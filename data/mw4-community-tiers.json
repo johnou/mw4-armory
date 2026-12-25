@@ -1,0 +1,599 @@
+{
+  "meta": {
+    "updated": "2026-12-21",
+    "status": "community-reported",
+    "notice": "These tiers are community opinion, not Activision data. Activision has not published damage, time to kill or the Gunsmith bars, so no tier can be worked out from official numbers. Each list below belongs to the site that made it, with its own method and date, and it can change with any patch.",
+    "sources": [
+      {
+        "id": "ggranked",
+        "name": "ggranked",
+        "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons",
+        "retrieved": "2026-11-04",
+        "scope": "Multiplayer weapon tier list, launch 2026, last updated 3 November 2026",
+        "method": "Total TTK at 10-25 m: time to kill with one missed shot, plus ADS and sprint to fire. Each entry carries that figure in milliseconds."
+      },
+      {
+        "id": "dmzradar",
+        "name": "DMZ Radar",
+        "url": "https://dmzradar.com/meta.html",
+        "retrieved": "2026-12-21",
+        "scope": "DMZ PvP tier list of all 28 guns, last updated 28 October 2026",
+        "method": "DMZ Radar ranks all 28 guns itself from every DMZ tier list since launch, with the launch Multiplayer lists at a lower weight, since DMZ has its own weapon tuning. The trend words compare each gun with its ranking of 24 October."
+      }
+    ]
+  },
+  "tiers": [
+    {
+      "weapon": "50-gs",
+      "source": "ggranked",
+      "tier": "S",
+      "name": "GS Magna",
+      "apex": true,
+      "ms": 674
+    },
+    {
+      "weapon": "vel-46",
+      "source": "ggranked",
+      "tier": "S",
+      "name": "VEL 46",
+      "apex": false,
+      "ms": 753,
+      "prev": {
+        "tier": "S",
+        "ms": 762,
+        "date": "2026-10-24"
+      }
+    },
+    {
+      "weapon": "iso-nightshade",
+      "source": "ggranked",
+      "tier": "S",
+      "name": "ISO Nightshade",
+      "apex": false,
+      "ms": 761,
+      "prev": {
+        "tier": "S",
+        "ms": 774,
+        "date": "2026-10-24"
+      }
+    },
+    {
+      "weapon": "m4",
+      "source": "ggranked",
+      "tier": "S",
+      "name": "M4",
+      "apex": false,
+      "ms": 819
+    },
+    {
+      "weapon": "ppsh-41",
+      "source": "ggranked",
+      "tier": "A",
+      "name": "PPSh-41",
+      "apex": false,
+      "ms": 819,
+      "prev": {
+        "tier": "A",
+        "ms": 842,
+        "date": "2026-10-24"
+      }
+    },
+    {
+      "weapon": "wz-55-striga",
+      "source": "ggranked",
+      "tier": "A",
+      "name": "Wz.55 Striga",
+      "apex": false,
+      "ms": 821,
+      "prev": {
+        "tier": "A",
+        "ms": 831,
+        "date": "2026-10-24"
+      }
+    },
+    {
+      "weapon": "x-58-nyx",
+      "source": "ggranked",
+      "tier": "A",
+      "name": "X-58 Nyx",
+      "apex": false,
+      "ms": 836,
+      "prev": {
+        "tier": "A",
+        "ms": 837,
+        "date": "2026-10-24"
+      }
+    },
+    {
+      "weapon": "axion",
+      "source": "ggranked",
+      "tier": "A",
+      "name": "Axion",
+      "apex": false,
+      "ms": 853
+    },
+    {
+      "weapon": "patriot-xmr",
+      "source": "ggranked",
+      "tier": "A",
+      "name": "Patriot XMR",
+      "apex": false,
+      "ms": 861
+    },
+    {
+      "weapon": "han-86",
+      "source": "ggranked",
+      "tier": "A",
+      "name": "Han 86",
+      "apex": false,
+      "ms": 864,
+      "prev": {
+        "tier": "A",
+        "ms": 858,
+        "date": "2026-10-24"
+      }
+    },
+    {
+      "weapon": "m4",
+      "source": "ggranked",
+      "tier": "A",
+      "name": "M4 Hurricane",
+      "apex": true,
+      "ms": 873
+    },
+    {
+      "weapon": "hyeon-burst",
+      "source": "ggranked",
+      "tier": "A",
+      "name": "Hyeon Hyperburst",
+      "apex": true,
+      "ms": 875
+    },
+    {
+      "weapon": "x-58-nyx",
+      "source": "ggranked",
+      "tier": "B",
+      "name": "X-58 Void",
+      "apex": true,
+      "ms": 876,
+      "prev": {
+        "tier": "B",
+        "ms": 888,
+        "date": "2026-10-24"
+      }
+    },
+    {
+      "weapon": "kastov-762",
+      "source": "ggranked",
+      "tier": "B",
+      "name": "Kastov 762",
+      "apex": false,
+      "ms": 881,
+      "prev": {
+        "tier": "B",
+        "ms": 886,
+        "date": "2026-10-24"
+      }
+    },
+    {
+      "weapon": "cronen-squall",
+      "source": "ggranked",
+      "tier": "B",
+      "name": "Cronen Squall",
+      "apex": false,
+      "ms": 915
+    },
+    {
+      "weapon": "sang-9mm",
+      "source": "ggranked",
+      "tier": "B",
+      "name": "Sang 9mm",
+      "apex": false,
+      "ms": 933
+    },
+    {
+      "weapon": "krait-p68",
+      "source": "ggranked",
+      "tier": "B",
+      "name": "Krait P68",
+      "apex": false,
+      "ms": 950
+    },
+    {
+      "weapon": "oden",
+      "source": "ggranked",
+      "tier": "B",
+      "name": "Oden",
+      "apex": false,
+      "ms": 960,
+      "prev": {
+        "tier": "B",
+        "ms": 957,
+        "date": "2026-10-24"
+      }
+    },
+    {
+      "weapon": "mar-9",
+      "source": "ggranked",
+      "tier": "B",
+      "name": "MAR-9 Auto",
+      "apex": true,
+      "ms": 966
+    },
+    {
+      "weapon": "50-gs",
+      "source": "ggranked",
+      "tier": "B",
+      "name": ".50 GS",
+      "apex": false,
+      "ms": 985
+    },
+    {
+      "weapon": "hyeon-burst",
+      "source": "ggranked",
+      "tier": "B",
+      "name": "Hyeon Burst",
+      "apex": false,
+      "ms": 1030
+    },
+    {
+      "weapon": "mar-9",
+      "source": "ggranked",
+      "tier": "B",
+      "name": "MAR-9",
+      "apex": false,
+      "ms": 1035
+    },
+    {
+      "weapon": "mojave-357",
+      "source": "ggranked",
+      "tier": "B",
+      "name": "Mojave .357",
+      "apex": false,
+      "ms": 1036
+    },
+    {
+      "weapon": "type-73",
+      "source": "ggranked",
+      "tier": "C",
+      "name": "Type 73 Assault",
+      "apex": true,
+      "ms": 1075
+    },
+    {
+      "weapon": "finn-lmg",
+      "source": "ggranked",
+      "tier": "C",
+      "name": "FiNN LMG",
+      "apex": false,
+      "ms": 1088,
+      "prev": {
+        "tier": "C",
+        "ms": 1086,
+        "date": "2026-10-24"
+      }
+    },
+    {
+      "weapon": "wz-55-striga",
+      "source": "ggranked",
+      "tier": "C",
+      "name": "Wz.55 Striga Rampage",
+      "apex": true,
+      "ms": 1090
+    },
+    {
+      "weapon": "type-73",
+      "source": "ggranked",
+      "tier": "C",
+      "name": "Type 73",
+      "apex": false,
+      "ms": 1126
+    },
+    {
+      "weapon": "apoc-338",
+      "source": "ggranked",
+      "tier": "C",
+      "name": "APOC 338 Praetor",
+      "apex": true,
+      "ms": 1132
+    },
+    {
+      "weapon": "apoc-338",
+      "source": "ggranked",
+      "tier": "C",
+      "name": "APOC-338",
+      "apex": false,
+      "ms": 1155
+    },
+    {
+      "weapon": "mojave-357",
+      "source": "ggranked",
+      "tier": "C",
+      "name": "Mojave Lawless",
+      "apex": true,
+      "ms": 1239
+    },
+    {
+      "weapon": "oden",
+      "source": "ggranked",
+      "tier": "C",
+      "name": "Oden Sentinel",
+      "apex": true,
+      "ms": 1412,
+      "prev": {
+        "tier": "C",
+        "ms": 1406,
+        "date": "2026-10-24"
+      }
+    },
+    {
+      "weapon": "finn-lmg",
+      "source": "ggranked",
+      "tier": "C",
+      "name": "FiNN Adverse",
+      "apex": true,
+      "ms": 1473,
+      "prev": {
+        "tier": "C",
+        "ms": 1469,
+        "date": "2026-10-24"
+      }
+    },
+    {
+      "weapon": "signal-50",
+      "source": "ggranked",
+      "tier": "C",
+      "name": "Signal 50",
+      "apex": false,
+      "ms": 1543
+    },
+    {
+      "weapon": "oris-8-6",
+      "source": "ggranked",
+      "tier": "D",
+      "name": "Oris 8.6",
+      "apex": false,
+      "ms": 1551
+    },
+    {
+      "weapon": "signal-50",
+      "source": "ggranked",
+      "tier": "D",
+      "name": "Signal Inferno",
+      "apex": true,
+      "ms": 1629
+    },
+    {
+      "weapon": "mosin-nagant",
+      "source": "ggranked",
+      "tier": "D",
+      "name": "Mosin-Nagant",
+      "apex": false,
+      "ms": 2534
+    },
+    {
+      "weapon": "kg-7-vulcan",
+      "source": "ggranked",
+      "tier": "D",
+      "name": "KG-7 Vulcan",
+      "apex": false,
+      "ms": 2623
+    },
+    {
+      "weapon": "astaroth-57",
+      "source": "ggranked",
+      "tier": "D",
+      "name": "Astaroth .57",
+      "apex": false,
+      "ms": 2940
+    },
+    {
+      "weapon": "astaroth-57",
+      "source": "ggranked",
+      "tier": "D",
+      "name": "Astaroth .57 Infiltrator",
+      "apex": true,
+      "ms": 3790
+    },
+    {
+      "weapon": "han-86",
+      "source": "dmzradar",
+      "tier": "S",
+      "name": "Han 86",
+      "trend": "same"
+    },
+    {
+      "weapon": "ppsh-41",
+      "source": "dmzradar",
+      "tier": "S",
+      "name": "PPSh-41",
+      "trend": "same"
+    },
+    {
+      "weapon": "m4",
+      "source": "dmzradar",
+      "tier": "S",
+      "name": "M4",
+      "trend": "same"
+    },
+    {
+      "weapon": "iso-nightshade",
+      "source": "dmzradar",
+      "tier": "S",
+      "name": "ISO Nightshade",
+      "trend": "same"
+    },
+    {
+      "weapon": "kastov-762",
+      "source": "dmzradar",
+      "tier": "S",
+      "name": "Kastov 762",
+      "trend": "same"
+    },
+    {
+      "weapon": "x-58-nyx",
+      "source": "dmzradar",
+      "tier": "S",
+      "name": "X-58 Nyx",
+      "trend": "same"
+    },
+    {
+      "weapon": "rezi-12",
+      "source": "dmzradar",
+      "tier": "A",
+      "name": "Rezi 12",
+      "trend": "same"
+    },
+    {
+      "weapon": "finn-lmg",
+      "source": "dmzradar",
+      "tier": "A",
+      "name": "FiNN LMG",
+      "trend": "same"
+    },
+    {
+      "weapon": "warlord",
+      "source": "dmzradar",
+      "tier": "A",
+      "name": "Warlord",
+      "trend": "same"
+    },
+    {
+      "weapon": "hyeon-burst",
+      "source": "dmzradar",
+      "tier": "A",
+      "name": "Hyeon Burst",
+      "trend": "same"
+    },
+    {
+      "weapon": "type-73",
+      "source": "dmzradar",
+      "tier": "A",
+      "name": "Type 73",
+      "trend": "same"
+    },
+    {
+      "weapon": "kg-7-vulcan",
+      "source": "dmzradar",
+      "tier": "A",
+      "name": "KG-7 Vulcan",
+      "trend": "same"
+    },
+    {
+      "weapon": "signal-50",
+      "source": "dmzradar",
+      "tier": "A",
+      "name": "Signal 50",
+      "trend": "same"
+    },
+    {
+      "weapon": "mar-9",
+      "source": "dmzradar",
+      "tier": "B",
+      "name": "MAR-9",
+      "trend": "same"
+    },
+    {
+      "weapon": "vel-46",
+      "source": "dmzradar",
+      "tier": "B",
+      "name": "VEL 46",
+      "trend": "down",
+      "prev": {
+        "tier": "A",
+        "date": "2026-10-24"
+      }
+    },
+    {
+      "weapon": "cronen-squall",
+      "source": "dmzradar",
+      "tier": "B",
+      "name": "Cronen Squall",
+      "trend": "same"
+    },
+    {
+      "weapon": "oris-8-6",
+      "source": "dmzradar",
+      "tier": "B",
+      "name": "Oris 8.6",
+      "trend": "same"
+    },
+    {
+      "weapon": "mosin-nagant",
+      "source": "dmzradar",
+      "tier": "B",
+      "name": "Mosin-Nagant",
+      "trend": "same"
+    },
+    {
+      "weapon": "axion",
+      "source": "dmzradar",
+      "tier": "B",
+      "name": "Axion",
+      "trend": "same"
+    },
+    {
+      "weapon": "patriot-xmr",
+      "source": "dmzradar",
+      "tier": "B",
+      "name": "Patriot XMR",
+      "trend": "same"
+    },
+    {
+      "weapon": "apoc-338",
+      "source": "dmzradar",
+      "tier": "B",
+      "name": "APOC-338",
+      "trend": "same"
+    },
+    {
+      "weapon": "astaroth-57",
+      "source": "dmzradar",
+      "tier": "C",
+      "name": "Astaroth .57",
+      "trend": "same"
+    },
+    {
+      "weapon": "wz-55-striga",
+      "source": "dmzradar",
+      "tier": "C",
+      "name": "WZ.55 Striga",
+      "trend": "same"
+    },
+    {
+      "weapon": "oden",
+      "source": "dmzradar",
+      "tier": "C",
+      "name": "Oden",
+      "trend": "same"
+    },
+    {
+      "weapon": "50-gs",
+      "source": "dmzradar",
+      "tier": "D",
+      "name": ".50 GS",
+      "trend": "same"
+    },
+    {
+      "weapon": "krait-p68",
+      "source": "dmzradar",
+      "tier": "D",
+      "name": "Krait P68",
+      "trend": "same"
+    },
+    {
+      "weapon": "mojave-357",
+      "source": "dmzradar",
+      "tier": "D",
+      "name": "Mojave .357",
+      "trend": "same"
+    },
+    {
+      "weapon": "sang-9mm",
+      "source": "dmzradar",
+      "tier": "D",
+      "name": "SANG 9mm",
+      "trend": "same"
+    }
+  ]
+}

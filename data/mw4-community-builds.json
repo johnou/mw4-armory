@@ -1,0 +1,2537 @@
+{
+  "meta": {
+    "updated": "2026-12-21",
+    "status": "community-reported",
+    "notice": "Builds listed by a community site, not by Activision. They change with every patch, and a pick rate is that site's own measure of how often a weapon is chosen in Multiplayer.",
+    "sources": [
+      {
+        "id": "codmunity",
+        "name": "CODMunity",
+        "url": "https://codmunity.gg/mw4",
+        "retrieved": "2026-12-21",
+        "scope": "Builds listed on the 27 weapon pages for Multiplayer and DMZ, their tier on the Multiplayer meta page, and each weapon's Multiplayer pick rate (its share of Multiplayer picks on 20 December 2026, the latest day in its popularity history)"
+      }
+    ],
+    "prevPickRates": {
+      "axion": {
+        "rate": 16.2,
+        "date": "2026-12-14"
+      },
+      "ppsh-41": {
+        "rate": 11,
+        "date": "2026-12-14"
+      },
+      "m4": {
+        "rate": 6.1,
+        "date": "2026-12-14"
+      },
+      "vel-46": {
+        "rate": 6.1,
+        "date": "2026-12-14"
+      },
+      "kg-7-vulcan": {
+        "rate": 5.6,
+        "date": "2026-12-14"
+      },
+      "han-86": {
+        "rate": 4.2,
+        "date": "2026-12-14"
+      },
+      "mosin-nagant": {
+        "rate": 4,
+        "date": "2026-12-14"
+      },
+      "patriot-xmr": {
+        "rate": 3.6,
+        "date": "2026-12-14"
+      },
+      "x-58-nyx": {
+        "rate": 2.5,
+        "date": "2026-12-14"
+      },
+      "iso-nightshade": {
+        "rate": 2.8,
+        "date": "2026-12-14"
+      },
+      "wz-55-striga": {
+        "rate": 2.2,
+        "date": "2026-12-14"
+      },
+      "kastov-762": {
+        "rate": 2.2,
+        "date": "2026-12-14"
+      },
+      "rezi-12": {
+        "rate": 1.9,
+        "date": "2026-12-14"
+      },
+      "hyeon-burst": {
+        "rate": 1.2,
+        "date": "2026-12-14"
+      },
+      "astaroth-57": {
+        "rate": 1.2,
+        "date": "2026-12-14"
+      },
+      "mar-9": {
+        "rate": 1,
+        "date": "2026-12-14"
+      },
+      "oden": {
+        "rate": 1.1,
+        "date": "2026-12-14"
+      },
+      "cronen-squall": {
+        "rate": 1.2,
+        "date": "2026-12-14"
+      },
+      "finn-lmg": {
+        "rate": 1,
+        "date": "2026-12-14"
+      },
+      "oris-8-6": {
+        "rate": 0.7,
+        "date": "2026-12-08"
+      },
+      "signal-50": {
+        "rate": 0.7,
+        "date": "2026-12-14"
+      },
+      "type-73": {
+        "rate": 0.6,
+        "date": "2026-12-08"
+      },
+      "mojave-357": {
+        "rate": 0.5,
+        "date": "2026-12-14"
+      },
+      "sang-9mm": {
+        "rate": 0.5,
+        "date": "2026-12-14"
+      },
+      "apoc-338": {
+        "rate": 0.7,
+        "date": "2026-12-14"
+      },
+      "krait-p68": {
+        "rate": 0.4,
+        "date": "2026-12-14"
+      },
+      "warlord": {
+        "rate": 0.6,
+        "date": "2026-12-14"
+      }
+    }
+  },
+  "pickRates": {
+    "axion": 15,
+    "ppsh-41": 9.7,
+    "m4": 6.7,
+    "vel-46": 6,
+    "kg-7-vulcan": 5.9,
+    "han-86": 4.1,
+    "mosin-nagant": 4.1,
+    "patriot-xmr": 2.9,
+    "x-58-nyx": 2.9,
+    "iso-nightshade": 2.5,
+    "wz-55-striga": 2.5,
+    "kastov-762": 2.4,
+    "rezi-12": 2.1,
+    "hyeon-burst": 1.5,
+    "astaroth-57": 1.3,
+    "mar-9": 1.2,
+    "oden": 1.2,
+    "cronen-squall": 1.1,
+    "finn-lmg": 0.9,
+    "oris-8-6": 0.9,
+    "signal-50": 0.8,
+    "type-73": 0.8,
+    "mojave-357": 0.6,
+    "sang-9mm": 0.6,
+    "apoc-338": 0.5,
+    "krait-p68": 0.5,
+    "warlord": 0.5
+  },
+  "builds": [
+    {
+      "id": "rezi-12-mp-c03-6zyx8-gg11",
+      "weapon": "rezi-12",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": true,
+      "attachments": {
+        "muzzle": "FTAC LTS-707",
+        "rear-grip": "XRK Bygone-39",
+        "stock": "ZLR TAC12 Pro",
+        "bolt": "XRK Quad-80",
+        "guard": "Demo Service-12G"
+      },
+      "code": "C03-6ZYX8-GG11",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "rezi-12-mp-c03-6zyvj-t311",
+      "weapon": "rezi-12",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": false,
+      "attachments": {
+        "muzzle": "FTAC LTS-707",
+        "barrel": "ZLR Rogue 90 25\"",
+        "rear-grip": "XRK Bygone-39",
+        "stock": "ZLR TAC12 Pro",
+        "bolt": "XRK Quad-80"
+      },
+      "code": "C03-6ZYVJ-T311",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-11-10"
+    },
+    {
+      "id": "rezi-12-mp-c03-3sj5a-qju11",
+      "weapon": "rezi-12",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "muzzle": "FTAC LTS-707",
+        "barrel": "ZLR Rogue 90 25\"",
+        "stock": "ZLR TAC12 Pro",
+        "laser": "Schlager VISIV-5",
+        "bolt": "XRK Quad-80"
+      },
+      "code": "C03-3SJ5A-QJU11",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-11-10"
+    },
+    {
+      "id": "rezi-12-mp-c03-3lz3d-8rc11",
+      "weapon": "rezi-12",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": true,
+      "attachments": {
+        "muzzle": "FTAC LTS-707",
+        "barrel": "Haebang 635R-7",
+        "stock": "No Stock",
+        "laser": "Schlager VISIV-5",
+        "guard": "Demo Service-12G"
+      },
+      "code": "C03-3LZ3D-8RC11",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "warlord-mp-c04-3yj11-zy11",
+      "weapon": "warlord",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": true,
+      "attachments": {
+        "muzzle": "Mugi Kalnal-T 12G",
+        "barrel": "NK Gangta-12G",
+        "rear-grip": "DV3-Sinsok Grip",
+        "stock": "Mugi Tac-717 Stock",
+        "bolt": "L-Strike Bolt"
+      },
+      "code": "C04-3YJ11-ZY11",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "warlord-mp-c04-3m5xl-xmb11",
+      "weapon": "warlord",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": false,
+      "attachments": {
+        "muzzle": "Mugi Kalnal-T 12G",
+        "barrel": "NK Gangta-12G",
+        "rear-grip": "DV3-Sinsok Grip",
+        "stock": "Mugi Tac-717 Stock",
+        "laser": "SZ Gen.6 PEQ"
+      },
+      "code": "C04-3M5XL-XMB11",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-11-10"
+    },
+    {
+      "id": "warlord-mp-c04-3m5w2-kh511",
+      "weapon": "warlord",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "muzzle": "Mugi Kalnal-H 12G",
+        "barrel": "Mugi Chujeok-800",
+        "rear-grip": "DV3-Sinsok Grip",
+        "stock": "Mugi Tac-717 Stock",
+        "laser": "SZ Gen.6 PEQ"
+      },
+      "code": "C04-3M5W2-KH511",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-11-10"
+    },
+    {
+      "id": "krait-p68-mp-p03-2jd6p-8ixa9-f711",
+      "weapon": "krait-p68",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": true,
+      "attachments": {
+        "muzzle": "Expedite Drill L4",
+        "barrel": "SA Omni 5.5\"",
+        "rear-grip": "MAGTAC .45",
+        "ammunition": ".45 Auto Frangible",
+        "trigger-action": "P68 Tapper 9"
+      },
+      "code": "P03-2JD6P-8IXA9-F711",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "han-86-mp-a03-43qm8-awama-2s11",
+      "weapon": "han-86",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": false,
+      "attachments": {
+        "optic": "ZLR Type C",
+        "barrel": "HAN 86 Silenced 413mm",
+        "underbarrel": "FSS TAC90 Grip",
+        "rear-grip": "FTAC Griplord 80",
+        "ammunition": "5.56 NATO Overpressured"
+      },
+      "code": "A03-43QM8-AWAMA-2S11",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "han-86-mp-a03-43qci-kyel1-3f11",
+      "weapon": "han-86",
+      "mode": "multiplayer",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "muzzle": "FSS IS40",
+        "underbarrel": "FSS TAC90 Grip",
+        "rear-grip": "XRK Justice II Grip",
+        "laser": "XRK Clutch-LS",
+        "ammunition": "5.56 NATO Overpressured"
+      },
+      "code": "A03-43QCI-KYEL1-3F11",
+      "tier": "viable",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "han-86-mp-a03-axk52-fbt31-1",
+      "weapon": "han-86",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "optic": "ZLR Type C",
+        "muzzle": "XRK Mil-Tac Suppressor",
+        "magazine": "45 Round Mag",
+        "rear-grip": "FTAC Griplord 80",
+        "laser": "Schlager VISIV-5"
+      },
+      "code": "A03-AXK52-FBT31-1",
+      "tier": "very-good",
+      "meta": false,
+      "pro": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "m4-mp-a05-43qcd-d1g9c-a311",
+      "weapon": "m4",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": false,
+      "attachments": {
+        "muzzle": "FSS IS300",
+        "barrel": "FT Cannonade 7\"",
+        "underbarrel": "FSS TAC90 Grip",
+        "rear-grip": "Schlager STB Grip",
+        "ammunition": "5.56 NATO Overpressured"
+      },
+      "code": "A05-43QCD-D1G9C-A311",
+      "tier": "meta",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "m4-mp-a05-42kkp-ny11",
+      "weapon": "m4",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "muzzle": "FSS IS300",
+        "barrel": "FT Cannonade 7\"",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "45 Round Mag",
+        "rear-grip": "Schlager STB Grip"
+      },
+      "code": "A05-42KKP-NY11",
+      "tier": "contender",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-11-10"
+    },
+    {
+      "id": "m4-mp-a05-av8yy-shhj1-1",
+      "weapon": "m4",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": true,
+      "attachments": {
+        "optic": "ZLR Type C",
+        "muzzle": "FSS IS40",
+        "underbarrel": "Hurricane Grip",
+        "rear-grip": "Schlager STB Grip",
+        "stock": "No Stock"
+      },
+      "code": "A05-AV8YY-SHHJ1-1",
+      "tier": "contender",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "m4-mp-a05-43qm8-azgwx-3411",
+      "weapon": "m4",
+      "mode": "multiplayer",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "optic": "ZLR Type C",
+        "muzzle": "XRK Mil-Tac Suppressor",
+        "underbarrel": "FSS TAC90 Grip",
+        "rear-grip": "Schlager STB Grip",
+        "ammunition": "5.56 NATO Overpressured"
+      },
+      "code": "A05-43QM8-AZGWX-3411",
+      "tier": "contender",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "hyeon-burst-mp-a09-43qcd-d4htw-vn11",
+      "weapon": "hyeon-burst",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": false,
+      "attachments": {
+        "muzzle": "FSS IS40",
+        "barrel": "Mugi Ingoem 559mm",
+        "underbarrel": "FSS TAC90 Grip",
+        "rear-grip": "HYN-Meipeul",
+        "ammunition": "6.8x43mm Overpressured"
+      },
+      "code": "A09-43QCD-D4HTW-VN11",
+      "tier": "absolute-meta",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-11-10"
+    },
+    {
+      "id": "hyeon-burst-mp-a09-43qcd-d4htw-vi11",
+      "weapon": "hyeon-burst",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": true,
+      "attachments": {
+        "muzzle": "FSS IS40",
+        "barrel": "Mugi Hwando-Z3 521mm",
+        "underbarrel": "FSS TAC90 Grip",
+        "rear-grip": "HYN-Meipeul",
+        "ammunition": "6.8x43mm Overpressured"
+      },
+      "code": "A09-43QCD-D4HTW-VI11",
+      "tier": "absolute-meta",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "hyeon-burst-mp-a09-43qci-l29w6-3s11",
+      "weapon": "hyeon-burst",
+      "mode": "multiplayer",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "muzzle": "FSS IS300",
+        "underbarrel": "FSS TAC90 Grip",
+        "rear-grip": "HYN-Meipeul",
+        "laser": "SA LAZ-500",
+        "ammunition": "6.8x43mm Overpressured"
+      },
+      "code": "A09-43QCI-L29W6-3S11",
+      "tier": "meta",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "hyeon-burst-mp-a09-3mc1s-6wh11",
+      "weapon": "hyeon-burst",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "muzzle": "FSS IS40",
+        "barrel": "Mugi Nullifier 482mm",
+        "magazine": "40 Round Mag",
+        "rear-grip": "HYN-Meipeul",
+        "laser": "SZ Gen.6 PEQ"
+      },
+      "code": "A09-3MC1S-6WH11",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-11-10"
+    },
+    {
+      "id": "hyeon-burst-mp-a09-3mc1s-6wk11",
+      "weapon": "hyeon-burst",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": true,
+      "attachments": {
+        "muzzle": "FSS IS40",
+        "barrel": "Mugi Nullifier 482mm",
+        "magazine": "40 Round Mag",
+        "rear-grip": "HYN-Meipeul",
+        "laser": "SZ Gen.6 PEQ"
+      },
+      "code": "A09-3MC1S-6WK11",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "patriot-xmr-mp-b04-43qcd-cxhtk-hw11",
+      "weapon": "patriot-xmr",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": true,
+      "attachments": {
+        "muzzle": "EXP Undertow Gen. 2",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "35 Round Mag",
+        "rear-grip": "EXP TR-Wrap",
+        "ammunition": "7.62 NATO Overpressured"
+      },
+      "code": "B04-43QCD-CXHTK-HW11",
+      "tier": "meta",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "patriot-xmr-mp-b04-43qcf-w4zk7-f711",
+      "weapon": "patriot-xmr",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": true,
+      "attachments": {
+        "muzzle": "Meiko 30CAL-SP",
+        "magazine": "35 Round Mag",
+        "rear-grip": "EXP TR-Wrap",
+        "laser": "SZ Gen.6 PEQ",
+        "ammunition": "7.62 NATO Overpressured"
+      },
+      "code": "B04-43QCF-W4ZK7-F711",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "kastov-762-mp-a01-43qcd-cxbj5-xs11",
+      "weapon": "kastov-762",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": false,
+      "attachments": {
+        "barrel": "FJX Ghostfire 16.3\"",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "45 Round Mag 7.62",
+        "rear-grip": "Hanbit TechGrip",
+        "ammunition": "7.62 Soviet Overpressured"
+      },
+      "code": "A01-43QCD-CXBJ5-XS11",
+      "tier": "meta",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "kastov-762-mp-a01-3m64w-h6r11",
+      "weapon": "kastov-762",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": true,
+      "attachments": {
+        "muzzle": "Ivanov QR600",
+        "magazine": "45 Round Mag 7.62",
+        "rear-grip": "Hanbit TechGrip",
+        "stock": "Kastov Dogfighter 27",
+        "laser": "Schlager VISIV-5"
+      },
+      "code": "A01-3M64W-H6R11",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "oden-mp-b01-43qcd-d1g9h-kb11",
+      "weapon": "oden",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": false,
+      "attachments": {
+        "muzzle": "TV Multical-77",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "30 Round Mag",
+        "ammunition": "12.7x55mm Overpressured",
+        "comb": "NXK-9F Comb"
+      },
+      "code": "B01-43QCD-D1G9H-KB11",
+      "tier": "contender",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "oden-mp-b01-3k9ya-vsmwf-5311",
+      "weapon": "oden",
+      "mode": "multiplayer",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "underbarrel": "FSS TAC90 Grip",
+        "stock": "Haebang Stal-W5",
+        "laser": "XRK Clutch-LS",
+        "ammunition": "12.7x55mm High Velocity",
+        "comb": "NXK-9F Comb"
+      },
+      "code": "B01-3K9YA-VSMWF-5311",
+      "tier": "viable",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "oden-mp-b01-3q1lb-xzj11",
+      "weapon": "oden",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "muzzle": "VLK SH-S12",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "30 Round Mag",
+        "laser": "Schlager VISIV-5",
+        "comb": "NXK-9F Comb"
+      },
+      "code": "B01-3Q1LB-XZJ11",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "axion-mp-a04-43qcd-d48ev-j911",
+      "weapon": "axion",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": false,
+      "attachments": {
+        "barrel": "Matuzek S5-Brace",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "40 Round Mag",
+        "rear-grip": "Matuzek Lockgrip",
+        "ammunition": ".300 BLK Overpressured"
+      },
+      "code": "A04-43QCD-D48EV-J911",
+      "tier": "absolute-meta",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "axion-mp-a04-43qcd-9z63z-k911",
+      "weapon": "axion",
+      "mode": "multiplayer",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "muzzle": "FSS IS40",
+        "barrel": "XRK 09-RTAC Pro",
+        "magazine": "40 Round Mag",
+        "ammunition": ".300 BLK Overpressured"
+      },
+      "code": "A04-43QCD-9Z63Z-K911",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "axion-mp-a04-3q4jr-rij11",
+      "weapon": "axion",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "muzzle": "FSS IS40",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "40 Round Mag",
+        "rear-grip": "Matuzek Lockgrip",
+        "laser": "Schlager VISIV-5"
+      },
+      "code": "A04-3Q4JR-RIJ11",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "cronen-squall-mp-b03-av1rr-21y91-1",
+      "weapon": "cronen-squall",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": false,
+      "attachments": {
+        "optic": "ZLR Type C",
+        "muzzle": "ZLR Cold Echo",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "30 Round Mag"
+      },
+      "code": "B03-AV1RR-21Y91-1",
+      "tier": "meta",
+      "note": "The source also lists a comb, which Activision's weapon sheet does not give this weapon, so it is left out.",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "cronen-squall-mp-b03-auyc1-swiq1-1",
+      "weapon": "cronen-squall",
+      "mode": "multiplayer",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "optic": "ZLR Type C",
+        "muzzle": "ZLR Cold Echo",
+        "magazine": "30 Round Mag",
+        "rear-grip": "FSS SQ-XT2"
+      },
+      "code": "B03-AUYC1-SWIQ1-1",
+      "tier": "viable",
+      "note": "The source also lists a comb, which Activision's weapon sheet does not give this weapon, so it is left out.",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "cronen-squall-mp-b03-axkay-b46s1-1",
+      "weapon": "cronen-squall",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "optic": "ZLR Type C",
+        "muzzle": "ZLR Cold Echo",
+        "magazine": "60 Round Drum",
+        "rear-grip": "FSS SQ-XT2",
+        "laser": "SZ Gen.6 PEQ"
+      },
+      "code": "B03-AXKAY-B46S1-1",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "iso-nightshade-mp-s06-3ynq7-yb11",
+      "weapon": "iso-nightshade",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": true,
+      "attachments": {
+        "muzzle": "XRK Herder 40",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "40 Round Mag",
+        "rear-grip": "ZLR Veloci Gen.2",
+        "stock": "Demo Kilo90 Stock"
+      },
+      "code": "S06-3YNQ7-YB11",
+      "tier": "meta",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "iso-nightshade-mp-s06-3ynq9-ub11",
+      "weapon": "iso-nightshade",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": true,
+      "attachments": {
+        "muzzle": "XRK Herder 40",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "50 Round Drum Mag",
+        "rear-grip": "ZLR Veloci Gen.2",
+        "stock": "No Stock"
+      },
+      "code": "S06-3YNQ9-UB11",
+      "tier": "contender",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-13"
+    },
+    {
+      "id": "vel-46-mp-s03-43qci-l29w6-3q11",
+      "weapon": "vel-46",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": false,
+      "attachments": {
+        "muzzle": "FSS Crackdown",
+        "underbarrel": "FSS TAC90 Grip",
+        "rear-grip": "Sakin Rubber Grip",
+        "laser": "XRK Clutch-LS",
+        "ammunition": "4.6x30mm Overpressured"
+      },
+      "code": "S03-43QCI-L29W6-3Q11",
+      "tier": "absolute-meta",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-11-10"
+    },
+    {
+      "id": "vel-46-mp-s03-43qcd-d4ep7-ku11",
+      "weapon": "vel-46",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": true,
+      "attachments": {
+        "muzzle": "FSS Crackdown",
+        "barrel": "VB-46 Series 11",
+        "underbarrel": "FSS TAC90 Grip",
+        "rear-grip": "Sakin Rubber Grip",
+        "ammunition": "4.6x30mm Overpressured"
+      },
+      "code": "S03-43QCD-D4EP7-KU11",
+      "tier": "absolute-meta",
+      "meta": true,
+      "pro": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "vel-46-mp-s03-3q4gm-3zw11",
+      "weapon": "vel-46",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "muzzle": "FSS Crackdown",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "60 Round Drum",
+        "rear-grip": "Sakin Rubber Grip",
+        "laser": "Schlager VISIV-5"
+      },
+      "code": "S03-3Q4GM-3ZW11",
+      "tier": "meta",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-11-10"
+    },
+    {
+      "id": "vel-46-mp-s03-43qcd-d4epc-vl11",
+      "weapon": "vel-46",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": true,
+      "attachments": {
+        "muzzle": "FSS Crackdown",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "60 Round Drum",
+        "rear-grip": "Sakin Rubber Grip",
+        "ammunition": "4.6x30mm Overpressured"
+      },
+      "code": "S03-43QCD-D4EPC-VL11",
+      "tier": "meta",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "wz-55-striga-mp-s04-3ka8z-i5dih-lh11",
+      "weapon": "wz-55-striga",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": false,
+      "attachments": {
+        "optic": "ZLR Type C",
+        "muzzle": "FTAC Silent Recon",
+        "magazine": "35 Round Mag",
+        "rear-grip": "Striga Wood Grip",
+        "ammunition": "9mm Makarov Overpressured"
+      },
+      "code": "S04-3KA8Z-I5DIH-LH11",
+      "tier": "meta",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "wz-55-striga-mp-s04-axkaw-qr1u1-1",
+      "weapon": "wz-55-striga",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "optic": "ZLR Type C",
+        "muzzle": "FTAC Silent Recon",
+        "magazine": "50 Round Drum Mag",
+        "rear-grip": "Striga Wood Grip",
+        "laser": "Schlager VISIV-5"
+      },
+      "code": "S04-AXKAW-QR1U1-1",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-11-10"
+    },
+    {
+      "id": "wz-55-striga-mp-s04-3k9yd-eqdhb-bn11",
+      "weapon": "wz-55-striga",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": true,
+      "attachments": {
+        "muzzle": "FTAC Silent Recon",
+        "barrel": "DS 9x18 Pro",
+        "magazine": "50 Round Drum Mag",
+        "laser": "QFL-S4.5",
+        "ammunition": "9mm Makarov Overpressured"
+      },
+      "code": "S04-3K9YD-EQDHB-BN11",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "ppsh-41-mp-s05-43qcd-crp3g-zs11",
+      "weapon": "ppsh-41",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": false,
+      "attachments": {
+        "muzzle": "Haebang BAM70",
+        "barrel": "Hanbit RDR-Tiger 50",
+        "underbarrel": "FSS TAC90 Grip",
+        "stock": "Hanbit Janggun-H9"
+      },
+      "code": "S05-43QCD-CRP3G-ZS11",
+      "tier": "contender",
+      "note": "The source also lists an ammunition type, which Activision's weapon sheet does not give this weapon, so it is left out.",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "ppsh-41-mp-s05-43qmd-fvze3-iy11",
+      "weapon": "ppsh-41",
+      "mode": "multiplayer",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "optic": "ZLR Type C",
+        "muzzle": "Haebang BAM70",
+        "stock": "Hanbit Janggun-H9",
+        "laser": "XRK Clutch-LS"
+      },
+      "code": "S05-43QMD-FVZE3-IY11",
+      "tier": "viable",
+      "note": "The source also lists an ammunition type, which Activision's weapon sheet does not give this weapon, so it is left out.",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "ppsh-41-mp-s05-43qcf-yqc9t-ej11",
+      "weapon": "ppsh-41",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "barrel": "Hanbit Chimmuk-INTR",
+        "underbarrel": "FSS TAC90 Grip",
+        "stock": "Hanbit Janggun-H9",
+        "laser": "Schlager VISIV-5"
+      },
+      "code": "S05-43QCF-YQC9T-EJ11",
+      "tier": "very-good",
+      "note": "The source also lists an ammunition type, which Activision's weapon sheet does not give this weapon, so it is left out.",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "x-58-nyx-mp-s08-3k9y5-mxr5c-1l11",
+      "weapon": "x-58-nyx",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": false,
+      "attachments": {
+        "barrel": "Mugi HYU-90 228mm",
+        "underbarrel": "FSS TAC90 Grip",
+        "rear-grip": "Mugi-X Wrap",
+        "stock": "No Stock",
+        "ammunition": "5.8x21mm Overpressured"
+      },
+      "code": "S08-3K9Y5-MXR5C-1L11",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "x-58-nyx-mp-s08-3mbrd-2kn11",
+      "weapon": "x-58-nyx",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "barrel": "Mugi HYU-90 228mm",
+        "magazine": "60 Round Mag",
+        "rear-grip": "Mugi-X Wrap",
+        "stock": "No Stock",
+        "laser": "Schlager VISIV-5"
+      },
+      "code": "S08-3MBRD-2KN11",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-11-10"
+    },
+    {
+      "id": "x-58-nyx-mp-s08-3q4ac-m7s11",
+      "weapon": "x-58-nyx",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": true,
+      "attachments": {
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "60 Round Mag",
+        "rear-grip": "Mugi-X Wrap",
+        "stock": "No Stock",
+        "laser": "Schlager VISIV-5"
+      },
+      "code": "S08-3Q4AC-M7S11",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-15"
+    },
+    {
+      "id": "finn-lmg-mp-l03-3rhvb-ta311",
+      "weapon": "finn-lmg",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": false,
+      "attachments": {
+        "muzzle": "EXP V-Tac Suppressor",
+        "underbarrel": "Bruen Renegade Grip",
+        "rear-grip": "FTAC R7 Wrap",
+        "stock": "EXP Bulldog-9",
+        "laser": "SZ Gen.6 PEQ"
+      },
+      "code": "L03-3RHVB-TA311",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "type-73-mp-l04-axpgr-abbd1-1",
+      "weapon": "type-73",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": false,
+      "attachments": {
+        "optic": "ZLR Type C",
+        "muzzle": "Ivanov QR600",
+        "underbarrel": "Bruen Renegade Grip",
+        "rear-grip": "Assault-L9 Wood Grip",
+        "laser": "Schlager VISIV-5"
+      },
+      "code": "L04-AXPGR-ABBD1-1",
+      "tier": "meta",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-11-20"
+    },
+    {
+      "id": "type-73-mp-l04-ksmft-i99s1-1",
+      "weapon": "type-73",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": true,
+      "attachments": {
+        "optic": "SZ SRE-7",
+        "muzzle": "Gauge-12 Mono",
+        "underbarrel": "Bruen Renegade Grip",
+        "rear-grip": "Assault-L9 Wood Grip",
+        "laser": "Schlager VISIV-5"
+      },
+      "code": "L04-KSMFT-I99S1-1",
+      "tier": "meta",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "type-73-mp-l04-axp4x-ivfq1-1",
+      "weapon": "type-73",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "optic": "ZLR Type C",
+        "muzzle": "Ivanov QR600",
+        "underbarrel": "Bruen Renegade Grip",
+        "stock": "No Stock",
+        "laser": "Schlager VISIV-5"
+      },
+      "code": "L04-AXP4X-IVFQ1-1",
+      "tier": "contender",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-11-20"
+    },
+    {
+      "id": "type-73-mp-l04-ksm3z-rte51-1",
+      "weapon": "type-73",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": true,
+      "attachments": {
+        "optic": "SZ SRE-7",
+        "muzzle": "Gauge-12 Mono",
+        "underbarrel": "Bruen Renegade Grip",
+        "stock": "No Stock",
+        "laser": "Schlager VISIV-5"
+      },
+      "code": "L04-KSM3Z-RTE51-1",
+      "tier": "contender",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "apoc-338-mp-l02-av4vw-e7bl1-1",
+      "weapon": "apoc-338",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": false,
+      "attachments": {
+        "optic": "ZLR Type C",
+        "muzzle": "TV Multical-77",
+        "barrel": "SA Trident 24.5\"",
+        "underbarrel": "Bruen Renegade Grip",
+        "rear-grip": "EXP Dyna-3 Grip"
+      },
+      "code": "L02-AV4VW-E7BL1-1",
+      "tier": "viable",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "apoc-338-mp-l02-21hgt-c59n8-11",
+      "weapon": "apoc-338",
+      "mode": "multiplayer",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "optic": "Cronen R808",
+        "muzzle": "TV Multical-77",
+        "underbarrel": "Bruen Renegade Grip",
+        "rear-grip": "EXP Dyna-3 Grip",
+        "stock": "No Stock"
+      },
+      "code": "L02-21HGT-C59N8-11",
+      "tier": "viable",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "apoc-338-mp-l02-axqut-znjd1-1",
+      "weapon": "apoc-338",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "optic": "ZLR Type C",
+        "muzzle": "TV Multical-77",
+        "underbarrel": "Bruen Renegade Grip",
+        "rear-grip": "EXP Dyna-3 Grip",
+        "laser": "SZ Gen.6 PEQ"
+      },
+      "code": "L02-AXQUT-ZNJD1-1",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mar-9-mp-m02-694wv-d5y11",
+      "weapon": "mar-9",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": false,
+      "attachments": {
+        "muzzle": "Meiko 30CAL-SP",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "10 Round Mag",
+        "rear-grip": "Schlager PLM-S9",
+        "laser": "SA LAZ-500"
+      },
+      "code": "M02-694WV-D5Y11",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-11-10"
+    },
+    {
+      "id": "mar-9-mp-m02-3m5z9-xnb11",
+      "weapon": "mar-9",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": true,
+      "attachments": {
+        "barrel": "Bruen Reaper-X",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "30 Round Mag",
+        "rear-grip": "Schlager PLM-S9",
+        "laser": "SZ Gen.6 PEQ"
+      },
+      "code": "M02-3M5Z9-XNB11",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mar-9-mp-m02-3m5z7-fmq11",
+      "weapon": "mar-9",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": true,
+      "attachments": {
+        "muzzle": "Meiko 30CAL-SP",
+        "barrel": "Bruen Ironhide 76",
+        "magazine": "30 Round Mag",
+        "rear-grip": "Schlager PLM-S9",
+        "laser": "SZ Gen.6 PEQ"
+      },
+      "code": "M02-3M5Z7-FMQ11",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "oris-8-6-mp-m01-26euu-dtkkn-11",
+      "weapon": "oris-8-6",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": false,
+      "attachments": {
+        "optic": "Cronen R808",
+        "muzzle": "EXP Undertow Gen. 2",
+        "underbarrel": "FSS TAC90 Grip",
+        "rear-grip": "Bruen R7-TC Grip",
+        "stock": "SA Dynamo-90 Stock"
+      },
+      "code": "M01-26EUU-DTKKN-11",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "oris-8-6-mp-m01-26q8x-k8wzy-11",
+      "weapon": "oris-8-6",
+      "mode": "multiplayer",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "optic": "Cronen R808",
+        "muzzle": "EXP Undertow Gen. 2",
+        "rear-grip": "Bruen R7-TC Grip",
+        "stock": "SA Dynamo-90 Stock",
+        "laser": "FJX EVR7"
+      },
+      "code": "M01-26Q8X-K8WZY-11",
+      "tier": "viable",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "oris-8-6-mp-m01-26hgm-cyyt3-11",
+      "weapon": "oris-8-6",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "optic": "Cronen R808",
+        "barrel": "EXP Shadow-70 14\"",
+        "underbarrel": "FSS TAC90 Grip",
+        "stock": "No Stock",
+        "laser": "Schlager VISIV-5"
+      },
+      "code": "M01-26HGM-CYYT3-11",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mosin-nagant-mp-m03-26es6-3p15q-11",
+      "weapon": "mosin-nagant",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": false,
+      "attachments": {
+        "optic": "Cronen R808",
+        "muzzle": "330TC2 Gridlock",
+        "barrel": "Mosin S762 Barrel",
+        "stock": "Lockwood Eagle Stock",
+        "bolt": "TV-Light 7- Bolt"
+      },
+      "code": "M03-26ES6-3P15Q-11",
+      "tier": "contender",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mosin-nagant-mp-m03-43qcf-w7nkx-el11",
+      "weapon": "mosin-nagant",
+      "mode": "multiplayer",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "magazine": "10 Round Mag",
+        "stock": "Lockwood Eagle Stock",
+        "laser": "Schlager VISIV-5",
+        "ammunition": "7.62x54mmR Overpressured",
+        "bolt": "TV-Light 7- Bolt"
+      },
+      "code": "M03-43QCF-W7NKX-EL11",
+      "tier": "viable",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mosin-nagant-mp-m03-26he5-1ah2n-11",
+      "weapon": "mosin-nagant",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "optic": "Cronen R808",
+        "muzzle": "330TC2 Gridlock",
+        "stock": "No Stock",
+        "laser": "Schlager VISIV-5",
+        "bolt": "TV-Light 7- Bolt"
+      },
+      "code": "M03-26HE5-1AH2N-11",
+      "tier": "contender",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "kg-7-vulcan-mp-r04-2g9q4-vhszy-11",
+      "weapon": "kg-7-vulcan",
+      "mode": "multiplayer",
+      "style": "Sniper",
+      "apex": true,
+      "attachments": {
+        "optic": "Schlager 7x",
+        "muzzle": "Ivanov QR600",
+        "barrel": "TT Baem 12\"",
+        "stock": "Bruen KG-7 Mk. IV",
+        "comb": "TT Type 40 Comb"
+      },
+      "code": "R04-2G9Q4-VHSZY-11",
+      "tier": "absolute-meta",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "kg-7-vulcan-mp-r04-2g9pv-17881-51",
+      "weapon": "kg-7-vulcan",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": true,
+      "attachments": {
+        "optic": "Schlager 7x",
+        "muzzle": "Ivanov QR600",
+        "barrel": "TT Baem 12\"",
+        "stock": "TT G76-RP Stock",
+        "bolt": "KT76 Light Bolt"
+      },
+      "code": "R04-2G9PV-17881-51",
+      "tier": "viable",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "astaroth-57-mp-r03-dbp8n-tuqq1-1",
+      "weapon": "astaroth-57",
+      "mode": "multiplayer",
+      "style": "Sniper",
+      "apex": false,
+      "attachments": {
+        "optic": "Schlager 7x",
+        "muzzle": "FSS Moodkiller",
+        "barrel": "FTAC Crosswind 30\"",
+        "rear-grip": "FJX S-TAC Grip",
+        "stock": "Cronen Strand-BG Stock"
+      },
+      "code": "R03-DBP8N-TUQQ1-1",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "astaroth-57-mp-r03-697tn-a7311",
+      "weapon": "astaroth-57",
+      "mode": "multiplayer",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "muzzle": "FSS Moodkiller",
+        "barrel": "FTAC Crosswind 30\"",
+        "rear-grip": "FJX S-TAC Grip",
+        "stock": "Cronen Strand-BG Stock",
+        "laser": "XRK Clutch-LS"
+      },
+      "code": "R03-697TN-A7311",
+      "tier": "viable",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "astaroth-57-mp-r03-deaxr-4qvf1-1",
+      "weapon": "astaroth-57",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "optic": "Schlager 7x",
+        "muzzle": "FSS Moodkiller",
+        "barrel": "FTAC Crosswind 30\"",
+        "stock": "Usenko V8-LKR",
+        "laser": "Schlager VISIV-5"
+      },
+      "code": "R03-DEAXR-4QVF1-1",
+      "tier": "viable",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "signal-50-mp-r02-2g9q7-txnbd-11",
+      "weapon": "signal-50",
+      "mode": "multiplayer",
+      "style": "Sniper",
+      "apex": false,
+      "attachments": {
+        "optic": "Schlager 7x",
+        "muzzle": "FSS DES-Tac70",
+        "barrel": "S50-SB GEN.2 22\"",
+        "rear-grip": "GL Zero Drop 6",
+        "stock": "EXP T50-S Heavy"
+      },
+      "code": "R02-2G9Q7-TXNBD-11",
+      "tier": "contender",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "signal-50-mp-r02-23y29-4k58u-11",
+      "weapon": "signal-50",
+      "mode": "multiplayer",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "optic": "Cronen R808",
+        "muzzle": "FSS DES-Tac70",
+        "barrel": "S50-SB GEN.2 22\"",
+        "rear-grip": "GL Zero Drop 6",
+        "stock": "EXP T50-S Heavy"
+      },
+      "code": "R02-23Y29-4K58U-11",
+      "tier": "viable",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "signal-50-mp-r02-2gexy-s9w43-11",
+      "weapon": "signal-50",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "optic": "Schlager 7x",
+        "muzzle": "FSS DES-Tac70",
+        "rear-grip": "EXP TRIM-54F",
+        "stock": "Cronen SN-PAD50",
+        "laser": "XRK Clutch-LS"
+      },
+      "code": "R02-2GEXY-S9W43-11",
+      "tier": "viable",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "sang-9mm-mp-p04-av4t9-xxjb1-1",
+      "weapon": "sang-9mm",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": true,
+      "attachments": {
+        "optic": "Z-Dot 9",
+        "muzzle": "Expedite Drill L4",
+        "magazine": "17 Round Mag",
+        "rear-grip": "SANG Wood Grip",
+        "trigger-action": "SANG Insta-F Trigger"
+      },
+      "code": "P04-AV4T9-XXJB1-1",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "sang-9mm-mp-p04-av3c2-i6wb1-1",
+      "weapon": "sang-9mm",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": true,
+      "attachments": {
+        "optic": "Z-Dot 9",
+        "muzzle": "Expedite Drill L4",
+        "barrel": "Hanbit SK Elite 9",
+        "rear-grip": "XRK M-Line Grip",
+        "trigger-action": "SANG Highmatch"
+      },
+      "code": "P04-AV3C2-I6WB1-1",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mojave-357-mp-p07-3k9y5-mru9p-es11",
+      "weapon": "mojave-357",
+      "mode": "multiplayer",
+      "style": "Versatile",
+      "apex": false,
+      "attachments": {
+        "barrel": "Bryson Snub 2\"",
+        "rear-grip": "SA Tyrant Grip",
+        "ammunition": ".357 Magnum Overpressured",
+        "trigger-action": "M357 Light",
+        "cylinder": "Mojave Speed Cylinder"
+      },
+      "code": "P07-3K9Y5-MRU9P-ES11",
+      "tier": "viable",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mojave-357-mp-p07-3k9yd-eqbww-ey11",
+      "weapon": "mojave-357",
+      "mode": "multiplayer",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "muzzle": "Matuzek H357-M Comp",
+        "barrel": "XRK Greywolf 7.5\"",
+        "laser": "GW MDL-2",
+        "ammunition": ".357 Magnum Overpressured",
+        "cylinder": "Mojave Speed Cylinder"
+      },
+      "code": "P07-3K9YD-EQBWW-EY11",
+      "tier": "viable",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mojave-357-mp-p07-43qcg-82x8m-i311",
+      "weapon": "mojave-357",
+      "mode": "multiplayer",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "barrel": "XRK Greywolf 7.5\"",
+        "laser": "Corvus Aves-3",
+        "ammunition": ".357 Magnum Snake Shot",
+        "trigger-action": "M357 Heavy",
+        "cylinder": "Mojave Speed Cylinder"
+      },
+      "code": "P07-43QCG-82X8M-I311",
+      "tier": "very-good",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "m4-dmz-a05-av8yv-ms7n1-1",
+      "weapon": "m4",
+      "mode": "dmz",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "optic": "ZLR Type C",
+        "muzzle": "FSS IS300",
+        "underbarrel": "Hurricane Grip",
+        "rear-grip": "Schlager STB Grip",
+        "stock": "No Stock"
+      },
+      "code": "A05-AV8YV-MS7N1-1",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "m4-dmz-a05-y1my9-5qu91-1",
+      "weapon": "m4",
+      "mode": "dmz",
+      "style": "Long Range",
+      "apex": false,
+      "attachments": {
+        "optic": "KV Corsac Holo",
+        "muzzle": "FSS IS300",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "60 Round Drum",
+        "rear-grip": "Schlager STB Grip"
+      },
+      "code": "A05-Y1MY9-5QU91-1",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "m4-dmz-a05-y1my9-5quc1-1",
+      "weapon": "m4",
+      "mode": "dmz",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "optic": "KV Corsac Holo",
+        "muzzle": "FSS IS300",
+        "underbarrel": "FSS TAC90 Grip",
+        "rear-grip": "Schlager STB Grip"
+      },
+      "code": "A05-Y1MY9-5QUC1-1",
+      "note": "The source also lists a magazine, which the M4 Hurricane Apex Attachment blocks, so it is left out.",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "rezi-12-dmz-c03-6k4l7-h211",
+      "weapon": "rezi-12",
+      "mode": "dmz",
+      "style": "Close Range",
+      "apex": true,
+      "attachments": {
+        "muzzle": "EXP Firelite 12",
+        "barrel": "ZLR Rogue 90 25\"",
+        "stock": "No Stock",
+        "bolt": "XRK Quad-80",
+        "guard": "Demo Service-12G"
+      },
+      "code": "C03-6K4L7-H211",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "rezi-12-dmz-c03-3sj25-zq551",
+      "weapon": "rezi-12",
+      "mode": "dmz",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "muzzle": "EXP Firelite 12",
+        "barrel": "ZLR Rogue 90 25\"",
+        "laser": "Schlager VISIV-5",
+        "comb": "LM Stock Sleeve",
+        "bolt": "XRK Quad-80"
+      },
+      "code": "C03-3SJ25-ZQ551",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-11-10"
+    },
+    {
+      "id": "krait-p68-dmz-p03-av21g-j4id1-1",
+      "weapon": "krait-p68",
+      "mode": "dmz",
+      "style": "Close Range",
+      "apex": true,
+      "attachments": {
+        "optic": "Z-Dot 9",
+        "muzzle": "Expedite Drill L4",
+        "barrel": "SA Omni 5.5\"",
+        "rear-grip": "MAGTAC .45",
+        "trigger-action": "P68 Tapper 9"
+      },
+      "code": "P03-AV21G-J4ID1-1",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "krait-p68-dmz-p03-42fvp-1d11",
+      "weapon": "krait-p68",
+      "mode": "dmz",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "muzzle": "SFO Proto-33",
+        "barrel": "Ballistarc GMA6 6\"",
+        "magazine": "20 Round Mag",
+        "rear-grip": "MAGTAC .45",
+        "trigger-action": "P68 Tapper 9"
+      },
+      "code": "P03-42FVP-1D11",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-11-10"
+    },
+    {
+      "id": "sang-9mm-dmz-p04-av364-39gu1-1",
+      "weapon": "sang-9mm",
+      "mode": "dmz",
+      "style": "Close Range",
+      "apex": true,
+      "attachments": {
+        "optic": "Z-Dot 9",
+        "muzzle": "SFO Proto-33",
+        "barrel": "TT CP-9mm Barrel",
+        "magazine": "24 Round Mag",
+        "trigger-action": "SANG Highmatch"
+      },
+      "code": "P04-AV364-39GU1-1",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "signal-50-dmz-r02-2g9q7-qsy1b-11",
+      "weapon": "signal-50",
+      "mode": "dmz",
+      "style": "Sniper",
+      "apex": true,
+      "attachments": {
+        "optic": "Schlager 7x",
+        "muzzle": "FSS HOC-30",
+        "barrel": "MR50 Tyrant 29\"",
+        "rear-grip": "GL Zero Drop 6",
+        "stock": "EXP T50-S Heavy"
+      },
+      "code": "R02-2G9Q7-QSY1B-11",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "signal-50-dmz-r02-2g9q7-qsy19-11",
+      "weapon": "signal-50",
+      "mode": "dmz",
+      "style": "Sniper",
+      "apex": false,
+      "attachments": {
+        "optic": "Schlager 7x",
+        "muzzle": "FSS HOC-30",
+        "barrel": "MR50 Tyrant 29\"",
+        "rear-grip": "GL Zero Drop 6",
+        "stock": "EXP T50-S Heavy"
+      },
+      "code": "R02-2G9Q7-QSY19-11",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-11-10"
+    },
+    {
+      "id": "han-86-dmz-a03-y1mv4-ffyy1-1",
+      "weapon": "han-86",
+      "mode": "dmz",
+      "style": "Long Range",
+      "apex": false,
+      "attachments": {
+        "optic": "KV Corsac Holo",
+        "barrel": "HAN 86 Silenced 413mm",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "60 Round Drum",
+        "rear-grip": "FTAC Griplord 80"
+      },
+      "code": "A03-Y1MV4-FFYY1-1",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "han-86-dmz-a03-3pxmw-3pd11",
+      "weapon": "han-86",
+      "mode": "dmz",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "muzzle": "FSS IS40",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "60 Round Drum",
+        "rear-grip": "FTAC Griplord 80",
+        "laser": "Schlager VISIV-5"
+      },
+      "code": "A03-3PXMW-3PD11",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "hyeon-burst-dmz-a09-y1n2a-qbfd1-1",
+      "weapon": "hyeon-burst",
+      "mode": "dmz",
+      "style": "Long Range",
+      "apex": false,
+      "attachments": {
+        "optic": "KV Corsac Holo",
+        "muzzle": "FSS IS40",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "60 Round Drum Mag",
+        "rear-grip": "HYN-Meipeul"
+      },
+      "code": "A09-Y1N2A-QBFD1-1",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "hyeon-burst-dmz-a09-y1n29-5yah1-1",
+      "weapon": "hyeon-burst",
+      "mode": "dmz",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "optic": "KV Corsac Holo",
+        "muzzle": "XRK Mil-Tac Suppressor",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "60 Round Drum Mag",
+        "rear-grip": "HYN-Meipeul"
+      },
+      "code": "A09-Y1N29-5YAH1-1",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "hyeon-burst-dmz-a09-y1n2a-qbfg1-1",
+      "weapon": "hyeon-burst",
+      "mode": "dmz",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "optic": "KV Corsac Holo",
+        "muzzle": "FSS IS40",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "60 Round Drum Mag",
+        "rear-grip": "HYN-Meipeul"
+      },
+      "code": "A09-Y1N2A-QBFG1-1",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "patriot-xmr-dmz-b04-y1mva-pvj31-1",
+      "weapon": "patriot-xmr",
+      "mode": "dmz",
+      "style": "Long Range",
+      "apex": true,
+      "attachments": {
+        "optic": "KV Corsac Holo",
+        "muzzle": "EXP Undertow Gen. 2",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "50 Round Drum Mag",
+        "rear-grip": "EXP TR-Wrap"
+      },
+      "code": "B04-Y1MVA-PVJ31-1",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "kastov-762-dmz-a01-3pxjr-dei11",
+      "weapon": "kastov-762",
+      "mode": "dmz",
+      "style": "Long Range",
+      "apex": true,
+      "attachments": {
+        "muzzle": "Gauge-12 Mono",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "75 Round Drum Mag 7.62",
+        "rear-grip": "Hanbit TechGrip",
+        "laser": "Schlager VISIV-5"
+      },
+      "code": "A01-3PXJR-DEI11",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "oden-dmz-b01-y1my9-5qu91-1",
+      "weapon": "oden",
+      "mode": "dmz",
+      "style": "Long Range",
+      "apex": false,
+      "attachments": {
+        "optic": "KV Corsac Holo",
+        "muzzle": "TV Multical-77",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "30 Round Mag",
+        "comb": "NXK-9F Comb"
+      },
+      "code": "B01-Y1MY9-5QU91-1",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "oden-dmz-b01-21wsj-5cagk-au11",
+      "weapon": "oden",
+      "mode": "dmz",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "underbarrel": "FSS TAC90 Grip",
+        "stock": "Haebang Stal-W5",
+        "laser": "Schlager VISIV-5",
+        "ammunition": "12.7x55mm Armor Piercing",
+        "comb": "NXK-9F Comb"
+      },
+      "code": "B01-21WSJ-5CAGK-AU11",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "axion-dmz-a04-y1n21-b8cn1-1",
+      "weapon": "axion",
+      "mode": "dmz",
+      "style": "Long Range",
+      "apex": false,
+      "attachments": {
+        "optic": "KV Corsac Holo",
+        "barrel": "Matuzek S5-Brace",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "100 Round Drum",
+        "rear-grip": "Matuzek Lockgrip"
+      },
+      "code": "A04-Y1N21-B8CN1-1",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-11-24"
+    },
+    {
+      "id": "axion-dmz-a04-21wsg-fc5uj-qs11",
+      "weapon": "axion",
+      "mode": "dmz",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "muzzle": "FSS IS300",
+        "barrel": "XRK 09-RTAC Pro",
+        "magazine": "100 Round Drum",
+        "ammunition": ".300 BLK Armor Piercing"
+      },
+      "code": "A04-21WSG-FC5UJ-QS11",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "cronen-squall-dmz-b03-y1n2a-qbfd1-1",
+      "weapon": "cronen-squall",
+      "mode": "dmz",
+      "style": "Long Range",
+      "apex": false,
+      "attachments": {
+        "optic": "KV Corsac Holo",
+        "muzzle": "Cronen Viel-68 Suppressor",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "60 Round Drum",
+        "rear-grip": "FSS SQ-XT2"
+      },
+      "code": "B03-Y1N2A-QBFD1-1",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "cronen-squall-dmz-b03-y1k9r-qqtd1-1",
+      "weapon": "cronen-squall",
+      "mode": "dmz",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "optic": "KV Corsac Holo",
+        "muzzle": "Cronen Viel-68 Suppressor",
+        "barrel": "Bryson Longhorn 20\"",
+        "magazine": "60 Round Drum",
+        "rear-grip": "FSS SQ-XT2"
+      },
+      "code": "B03-Y1K9R-QQTD1-1",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "iso-nightshade-dmz-s06-3pxjr-deh11",
+      "weapon": "iso-nightshade",
+      "mode": "dmz",
+      "style": "Close Range",
+      "apex": true,
+      "attachments": {
+        "muzzle": "FSS Crackdown",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "50 Round Drum Mag",
+        "rear-grip": "ZLR Veloci Gen.2",
+        "laser": "Schlager VISIV-5"
+      },
+      "code": "S06-3PXJR-DEH11",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "vel-46-dmz-s03-av24i-4uef1-1",
+      "weapon": "vel-46",
+      "mode": "dmz",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "optic": "ZLR Type C",
+        "muzzle": "FSS Crackdown",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "60 Round Drum",
+        "rear-grip": "Sakin Rubber Grip"
+      },
+      "code": "S03-AV24I-4UEF1-1",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-11-10"
+    },
+    {
+      "id": "vel-46-dmz-s03-45j1l-rq11",
+      "weapon": "vel-46",
+      "mode": "dmz",
+      "style": "Close Range",
+      "apex": true,
+      "attachments": {
+        "muzzle": "FSS Crackdown",
+        "barrel": "XRK Tango 380 Barrel",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "60 Round Drum",
+        "rear-grip": "Sakin Rubber Grip"
+      },
+      "code": "S03-45J1L-RQ11",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "wz-55-striga-dmz-s04-auybz-5a471-1",
+      "weapon": "wz-55-striga",
+      "mode": "dmz",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "optic": "ZLR Type C",
+        "muzzle": "FTAC Silent Recon",
+        "magazine": "50 Round Drum Mag",
+        "rear-grip": "Striga Wood Grip",
+        "stock": "EXP Calvary II Stock"
+      },
+      "code": "S04-AUYBZ-5A471-1",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-11-10"
+    },
+    {
+      "id": "wz-55-striga-dmz-s04-3k9yd-eqdhb-bn11",
+      "weapon": "wz-55-striga",
+      "mode": "dmz",
+      "style": "Close Range",
+      "apex": true,
+      "attachments": {
+        "muzzle": "FTAC Silent Recon",
+        "barrel": "DS 9x18 Pro",
+        "magazine": "50 Round Drum Mag",
+        "laser": "QFL-S4.5",
+        "ammunition": "9mm Makarov Overpressured"
+      },
+      "code": "S04-3K9YD-EQDHB-BN11",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "ppsh-41-dmz-s05-axmqf-paxf1-1",
+      "weapon": "ppsh-41",
+      "mode": "dmz",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "optic": "ZLR Type C",
+        "barrel": "Hanbit Chimmuk-INTR",
+        "underbarrel": "FSS TAC90 Grip",
+        "stock": "Hanbit Janggun-H9",
+        "laser": "Schlager VISIV-5"
+      },
+      "code": "S05-AXMQF-PAXF1-1",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-15"
+    },
+    {
+      "id": "ppsh-41-dmz-s05-21x3d-za5ns-6y11",
+      "weapon": "ppsh-41",
+      "mode": "dmz",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "optic": "ZLR Type C",
+        "muzzle": "Haebang BAM70",
+        "stock": "Hanbit Janggun-H9",
+        "laser": "Schlager VISIV-5"
+      },
+      "code": "S05-21X3D-ZA5NS-6Y11",
+      "note": "The source also lists an ammunition type, which Activision's weapon sheet does not give this weapon, so it is left out.",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "x-58-nyx-dmz-s08-45cr5-y911",
+      "weapon": "x-58-nyx",
+      "mode": "dmz",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "barrel": "Mugi HYU-90 228mm",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "60 Round Mag",
+        "rear-grip": "Mugi-X Wrap",
+        "stock": "No Stock"
+      },
+      "code": "S08-45CR5-Y911",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-11-10"
+    },
+    {
+      "id": "x-58-nyx-dmz-s08-3q4ac-m7s11",
+      "weapon": "x-58-nyx",
+      "mode": "dmz",
+      "style": "Close Range",
+      "apex": true,
+      "attachments": {
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "60 Round Mag",
+        "rear-grip": "Mugi-X Wrap",
+        "stock": "No Stock",
+        "laser": "Schlager VISIV-5"
+      },
+      "code": "S08-3Q4AC-M7S11",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "warlord-dmz-c04-3q1dg-zz311",
+      "weapon": "warlord",
+      "mode": "dmz",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "muzzle": "Mugi Kalnal-H 12G",
+        "barrel": "NK Gangta-12G",
+        "rear-grip": "Simpan-7 grip",
+        "laser": "SZ Gen.6 PEQ",
+        "bolt": "L-Strike Bolt"
+      },
+      "code": "C04-3Q1DG-ZZ311",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-11-10"
+    },
+    {
+      "id": "warlord-dmz-c04-3skjy-9j71",
+      "weapon": "warlord",
+      "mode": "dmz",
+      "style": "Close Range",
+      "apex": true,
+      "attachments": {
+        "muzzle": "Mugi Kalnal-H 12G",
+        "barrel": "NK Gangta-12G",
+        "underbarrel": "MIRE-50 Tac Grip",
+        "stock": "Mugi Tac-717 Stock",
+        "bolt": "L-Strike Bolt"
+      },
+      "code": "C04-3SKJY-9J71",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "finn-lmg-dmz-l03-vjyft-fr2s1-1",
+      "weapon": "finn-lmg",
+      "mode": "dmz",
+      "style": "Long Range",
+      "apex": false,
+      "attachments": {
+        "optic": "KV Corsac Holo",
+        "muzzle": "XRK Mil-Tac Suppressor",
+        "underbarrel": "Bruen Renegade Grip",
+        "magazine": "150 Round Box Mag",
+        "rear-grip": "FTAC R7 Wrap"
+      },
+      "code": "L03-VJYFT-FR2S1-1",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "type-73-dmz-l04-y1pfi-5svf1-1",
+      "weapon": "type-73",
+      "mode": "dmz",
+      "style": "Long Range",
+      "apex": false,
+      "attachments": {
+        "optic": "KV Corsac Holo",
+        "muzzle": "Ivanov QR600",
+        "underbarrel": "Bruen Renegade Grip",
+        "magazine": "100 Round Box Mag",
+        "rear-grip": "Assault-L9 Wood Grip"
+      },
+      "code": "L04-Y1PFI-5SVF1-1",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "type-73-dmz-l04-y1pfi-5l131-1",
+      "weapon": "type-73",
+      "mode": "dmz",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "optic": "SZ SRE-7",
+        "muzzle": "Ivanov QR600",
+        "underbarrel": "Bruen Renegade Grip",
+        "rear-grip": "Assault-L9 Wood Grip",
+        "laser": "Schlager VISIV-5"
+      },
+      "code": "L04-Y1PFI-5L131-1",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "apoc-338-dmz-l02-21hgt-f9yrn-11",
+      "weapon": "apoc-338",
+      "mode": "dmz",
+      "style": "Long Range",
+      "apex": false,
+      "attachments": {
+        "optic": "Cronen R808",
+        "muzzle": "EXP 450 RTL",
+        "barrel": "SA Trident 24.5\"",
+        "underbarrel": "Bruen Renegade Grip",
+        "rear-grip": "EXP Dyna-3 Grip"
+      },
+      "code": "L02-21HGT-F9YRN-11",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "apoc-338-dmz-l02-21hgt-f9yrr-11",
+      "weapon": "apoc-338",
+      "mode": "dmz",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "optic": "Cronen R808",
+        "muzzle": "EXP 450 RTL",
+        "barrel": "SA Trident 24.5\"",
+        "underbarrel": "Bruen Renegade Grip",
+        "rear-grip": "EXP Dyna-3 Grip"
+      },
+      "code": "L02-21HGT-F9YRR-11",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mar-9-dmz-m02-26es2-tcalu-11",
+      "weapon": "mar-9",
+      "mode": "dmz",
+      "style": "Long Range",
+      "apex": false,
+      "attachments": {
+        "optic": "Cronen R808",
+        "barrel": "Bruen Reaper-X",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "30 Round Mag",
+        "rear-grip": "Schlager PLM-S9"
+      },
+      "code": "M02-26ES2-TCALU-11",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-11-10"
+    },
+    {
+      "id": "mar-9-dmz-m02-21hb3-bsnsn-11",
+      "weapon": "mar-9",
+      "mode": "dmz",
+      "style": "Long Range",
+      "apex": true,
+      "attachments": {
+        "optic": "KV Corsac Holo",
+        "barrel": "Bruen Reaper-X",
+        "underbarrel": "FSS TAC90 Grip",
+        "magazine": "30 Round Mag",
+        "rear-grip": "Schlager PLM-S9"
+      },
+      "code": "M02-21HB3-BSNSN-11",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "oris-8-6-dmz-m01-26euu-c98gw-11",
+      "weapon": "oris-8-6",
+      "mode": "dmz",
+      "style": "Long Range",
+      "apex": false,
+      "attachments": {
+        "optic": "Cronen R808",
+        "barrel": "EXP Shadow-70 14\"",
+        "underbarrel": "FSS TAC90 Grip",
+        "rear-grip": "Bruen R7-TC Grip",
+        "stock": "SA Dynamo-90 Stock"
+      },
+      "code": "M01-26EUU-C98GW-11",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "oris-8-6-dmz-m01-26he1-qv54d-11",
+      "weapon": "oris-8-6",
+      "mode": "dmz",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "optic": "Cronen R808",
+        "barrel": "EXP Shadow-70 14\"",
+        "rear-grip": "Bruen R7-TC Grip",
+        "stock": "SA Dynamo-90 Stock",
+        "laser": "Schlager VISIV-5"
+      },
+      "code": "M01-26HE1-QV54D-11",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mosin-nagant-dmz-m03-26es6-3p4nh-11",
+      "weapon": "mosin-nagant",
+      "mode": "dmz",
+      "style": "Long Range",
+      "apex": false,
+      "attachments": {
+        "optic": "Cronen R808",
+        "muzzle": "330TC2 Gridlock",
+        "magazine": "10 Round Mag",
+        "stock": "Lockwood Eagle Stock",
+        "bolt": "TV-Light 7- Bolt"
+      },
+      "code": "M03-26ES6-3P4NH-11",
+      "meta": true,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mosin-nagant-dmz-m03-2gcc3-nebkd-11",
+      "weapon": "mosin-nagant",
+      "mode": "dmz",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "optic": "Schlager 7x",
+        "magazine": "10 Round Mag",
+        "stock": "Lockwood Eagle Stock",
+        "laser": "Schlager VISIV-5",
+        "bolt": "TV-Light 7- Bolt"
+      },
+      "code": "M03-2GCC3-NEBKD-11",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "kg-7-vulcan-dmz-r04-2g9q4-sd3qb-11",
+      "weapon": "kg-7-vulcan",
+      "mode": "dmz",
+      "style": "Sniper",
+      "apex": true,
+      "attachments": {
+        "optic": "Schlager 7x",
+        "muzzle": "Gauge-12 Mono",
+        "barrel": "Haebang RMT762 29\"",
+        "stock": "Bruen KG-7 Mk. IV",
+        "comb": "TT Type 40 Comb"
+      },
+      "code": "R04-2G9Q4-SD3QB-11",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "astaroth-57-dmz-r03-dbp8m-9hl91-1",
+      "weapon": "astaroth-57",
+      "mode": "dmz",
+      "style": "Sniper",
+      "apex": false,
+      "attachments": {
+        "optic": "Schlager 7x",
+        "muzzle": "Usenko 900 BL-X",
+        "barrel": "FTAC Harbinger 45\"",
+        "rear-grip": "FJX S-TAC Grip",
+        "stock": "Cronen Strand-BG Stock"
+      },
+      "code": "R03-DBP8M-9HL91-1",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "astaroth-57-dmz-r03-3m8uh-fsn11",
+      "weapon": "astaroth-57",
+      "mode": "dmz",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "muzzle": "Usenko 900 BL-X",
+        "barrel": "FTAC Harbinger 45\"",
+        "rear-grip": "FJX S-TAC Grip",
+        "stock": "Cronen Strand-BG Stock",
+        "laser": "Schlager VISIV-5"
+      },
+      "code": "R03-3M8UH-FSN11",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mojave-357-dmz-p07-43qcd-l46wk-tw11",
+      "weapon": "mojave-357",
+      "mode": "dmz",
+      "style": "Close Range",
+      "apex": false,
+      "attachments": {
+        "muzzle": "Mojave Flash",
+        "barrel": "XRK Greywolf 7.5\"",
+        "ammunition": ".357 Magnum Snake Shot",
+        "trigger-action": "M357 Heavy",
+        "cylinder": "Mojave Speed Cylinder"
+      },
+      "code": "P07-43QCD-L46WK-TW11",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mojave-357-dmz-p07-21wsp-a8xmv-zl11",
+      "weapon": "mojave-357",
+      "mode": "dmz",
+      "style": "Apex Attachment",
+      "apex": true,
+      "attachments": {
+        "muzzle": "Mojave Flash",
+        "barrel": "XRK Greywolf 7.5\"",
+        "laser": "GW MDL-2",
+        "ammunition": ".357 Magnum Armor Piercing",
+        "cylinder": "Mojave Speed Cylinder"
+      },
+      "code": "P07-21WSP-A8XMV-ZL11",
+      "meta": false,
+      "pro": false,
+      "updated": "2026-12-11"
+    }
+  ]
+}
