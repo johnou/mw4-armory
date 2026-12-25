@@ -41,6 +41,7 @@ let saved=read('saved',[]).filter(usable)
 let preview, timer, screen, benchmark, finderWeapon, finderProfile='balanced'
 const app=$('app'),modal=$('modal')
 $('info').innerHTML=icon('info',21)
+$('credits').insertAdjacentHTML('beforeend',icon('upRight',14))
 $('import').innerHTML=icon('import')+'Import code'
 $('info').onclick=$('credits').onclick=()=>showInfo()
 $('import').onclick=importCode

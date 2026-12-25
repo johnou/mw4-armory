@@ -53,6 +53,9 @@ function savedPage(){
    }catch{notify('Choose a valid Armory backup.')}
  }
 }
+function classLink(game,codes=false){
+ return `<a href="#${game}${codes?'-codes':''}">${game==='core'?'Core':'Hardcore'} class${icon('upRight',15)}</a>`
+}
 function featuredPage(){
  const gear={
    primary:'hyeon-burst',secondary:'50-gs',melee:'fss-carbon-edge-1095',
@@ -66,7 +69,7 @@ function featuredPage(){
  const names=new Map([...db.perks,...db.equipment,...db.killstreaks].map(x=>[x.id,x.name]))
  const setup=[['Perks',gear.perks],['Equipment',Object.values(gear.equipment)],['Killstreaks',gear.killstreaks]]
  app.innerHTML=`<div class="pagehead"><div><div class="eyebrow">Multiplayer / Community pairing</div>
- <h1>Hyeon Hyperburst + GS Magna</h1></div><div class="class-links"><a href="#core">Core class ↗</a><a href="#hardcore">Hardcore class ↗</a></div></div>
+ <h1>Hyeon Hyperburst + GS Magna</h1></div><div class="class-links">${classLink('core')}${classLink('hardcore')}</div></div>
  <p>Open with a three-round burst to the upper chest. If you miss a shot, the rifle slows to automatic fire. Fast Hands lets you switch to the full-auto pistol for close fights.</p>
  <div class="cards">${cards(rows,'builds')}</div>
  <div class="section-title"><h2>Class setup</h2></div>
@@ -151,7 +154,7 @@ function classPicksPage(){
    ` Switching to the code version changes primary ADS from ${Math.round(original.values.ads)} to ${Math.round(coded.values.ads)} ms.`:''
  app.innerHTML=`<div class="pagehead">
   <div><div class="eyebrow">OP Finder / ${hp} HP / Stats ${esc(db.dates.stats)}</div><h1>${title} class</h1></div>
-  <div class="class-links"><a href="#${other}${codes?'-codes':''}">${hardcore?'Core':'Hardcore'} class ↗</a><a href="#finder">OP Finder</a></div>
+  <div class="class-links">${classLink(other,codes)}<a href="#finder">OP Finder</a></div>
  </div>
  <div class="filters">
   <div class="class-switch">${modeLink(game,'All parts')}${modeLink(game+'-codes','Import codes')}</div>
@@ -198,7 +201,7 @@ function finderPage(){
    rows=allGuns?source.flatMap(w=>optimizeBuilds(arm,w.id,finderProfile).slice(0,1)).sort((a,b)=>b.score-a.score):optimizeBuilds(arm,finderWeapon,finderProfile)
    note=`Weighted gains over ${allGuns?'each weapon’s own base stats':'the stock '+esc(guns.get(finderWeapon).name)} for ${profile.name.toLowerCase()} play. ${allGuns?'The largest improvement may come from a weaker base weapon. ':''}Only combinations with mapped codes and reported modifiers qualify. Check inferred codes in MW4.`
  }
- app.innerHTML=`<div class="pagehead"><div><div class="eyebrow">Build optimizer / Stats feed ${db.dates.stats}</div><h1>OP Finder</h1></div><div class="class-links"><a href="#core">Core class ↗</a><a href="#hardcore">Hardcore class ↗</a>${button('weights',icon('info')+'How scores work')}</div></div>
+ app.innerHTML=`<div class="pagehead"><div><div class="eyebrow">Build optimizer / Stats feed ${db.dates.stats}</div><h1>OP Finder</h1></div><div class="class-links">${classLink('core')}${classLink('hardcore')}${button('weights',icon('info')+'How scores work')}</div></div>
  <div class="filters finderbar"><select id="findWeapon" aria-label="Optimize weapon">
  ${opt('all','Best gain per weapon',allGuns)}${opt('multiplayer','S-tier · Multiplayer presets',scope==='multiplayer')}${opt('dmz','S-tier · DMZ presets',scope==='dmz')}
  ${gunOptions(scope==='single'?finderWeapon:'',source)}</select>

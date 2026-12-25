@@ -131,7 +131,7 @@ tbody th{color:var(--mint)}
 .class-setup{grid-template-columns:repeat(3,minmax(0,1fr));margin:15px 0}
 .class-links,.class-switch{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .class-links a,.class-switch a{font-weight:600;font-size:13px}
-.class-links a{border:1px solid #33685f;background:#15312f;padding:9px 13px;border-radius:7px}
+.class-links a{display:inline-flex;align-items:center;gap:5px;border:1px solid #33685f;background:#15312f;padding:9px 13px;border-radius:7px}
 .class-links a:hover{background:#24473f}
 .class-switch{gap:4px;padding:4px;border:1px solid var(--line);border-radius:9px;background:#121920}
 .class-switch a{padding:8px 13px;color:#b2bdca;border-radius:6px}

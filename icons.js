@@ -1,6 +1,7 @@
 window.icon = (function(){
 const glyphs={
  down:'m6 9 6 6 6-6',right:'m9 6 6 6-6 6',back:'M20 12H4m7-7-7 7 7 7',
+ upRight:'M5 19 19 5M6 5h13v13',
  copy:'M9 8h11v13H9z M15 5V3H4v13h2',
  save:'M6 3h12v18l-6-4-6 4z',plus:'M12 5v14M5 12h14',close:'m6 6 12 12M6 18 18 6',
  check:'m4 12 5 5L20 6',expand:'M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5',
